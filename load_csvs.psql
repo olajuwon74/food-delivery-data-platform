@@ -1,0 +1,8 @@
+\copy food_delivery.cuisines FROM 'data/cuisines.csv' WITH (FORMAT csv, HEADER true, NULL '')
+\copy food_delivery.customers FROM 'data/customers.csv' WITH (FORMAT csv, HEADER true, NULL '')
+\copy food_delivery.addresses FROM 'data/addresses.csv' WITH (FORMAT csv, HEADER true, NULL '')
+\copy food_delivery.restaurants FROM 'data/restaurants.csv' WITH (FORMAT csv, HEADER true, NULL '')
+\copy food_delivery.menu_items FROM 'data/menu_items.csv' WITH (FORMAT csv, HEADER true, NULL '')
+\copy food_delivery.orders FROM 'data/orders.csv' WITH (FORMAT csv, HEADER true, NULL '')
+\copy food_delivery.order_items FROM 'data/order_items.csv' WITH (FORMAT csv, HEADER true, NULL '')
+\copy food_delivery.payments FROM 'data/payments.csv' WITH (FORMAT csv, HEADER true, NULL '')

@@ -1,0 +1,851 @@
+address_id,customer_id,address_type,street,city,state,postal_code,created_at,updated_at
+1,508,delivery,"Ikeja, Adeola Odeku Street",Enugu,FCT,451318,2025-05-25 17:06:01+00,2025-05-25 17:06:01+00
+2,292,billing,"Yaba, Marina Road",Enugu,Rivers,948103,2025-12-19 21:40:50+00,2025-12-19 21:40:50+00
+3,116,billing,"GRA, Airport Road",Ibadan,Lagos,872400,2025-09-14 20:23:54+00,2025-09-14 20:23:54+00
+4,346,delivery,"New Haven, Ahmadu Bello Way",Ibadan,Kano,967162,2026-09-07 04:58:39+00,2026-09-07 04:58:39+00
+5,438,delivery,"Lekki, Awolowo Road",Abuja,Oyo,,2026-02-05 05:31:39+00,2026-02-05 05:31:39+00
+6,144,delivery,"Surulere, Adeola Odeku Street",Enugu,Kano,346962,2026-01-06 20:23:22+00,2026-01-06 20:23:22+00
+7,458,delivery,"Wuse, Airport Road",Lagos,Enugu,785437,2026-08-09 11:02:32+00,2026-08-09 11:02:32+00
+8,369,billing,"Ikeja, Allen Avenue",Ilorin,Enugu,267476,2026-06-23 02:08:33+00,2026-06-23 02:08:33+00
+9,416,delivery,"Lekki, Airport Road",Benin City,Rivers,329773,2026-06-17 21:20:21+00,2026-06-17 21:20:21+00
+10,137,billing,"GRA, Independence Layout",Kano,Kwara,,2026-01-07 09:57:24+00,2026-01-07 09:57:24+00
+11,551,billing,"Surulere, Allen Avenue",Ilorin,Edo,181897,2026-09-15 22:16:12+00,2026-09-15 22:16:12+00
+12,578,delivery,"Rumuola, Ahmadu Bello Way",Ibadan,Oyo,444057,2025-03-29 03:43:24+00,2025-03-29 03:43:24+00
+13,533,delivery,"Surulere, Marina Road",Abuja,Kwara,947976,2025-12-10 04:30:17+00,2025-12-10 04:30:17+00
+14,57,billing,"Rumuola, Awolowo Road",Ilorin,Lagos,685942,2025-12-19 04:35:26+00,2025-12-19 04:35:26+00
+15,474,delivery,"Ikeja, Awolowo Road",Enugu,Lagos,,2026-06-07 13:17:56+00,2026-06-07 13:17:56+00
+16,224,delivery,"Ikeja, Awolowo Road",Benin City,FCT,667452,2026-03-26 04:30:12+00,2026-03-26 04:30:12+00
+17,62,delivery,"GRA, Adeola Odeku Street",Enugu,Kano,288725,2026-11-26 13:26:24+00,2026-11-26 13:26:24+00
+18,139,billing,"Wuse, Awolowo Road",Ilorin,Kano,493893,2026-08-18 20:03:45+00,2026-08-18 20:03:45+00
+19,83,billing,"Wuse, Allen Avenue",Ibadan,Kano,654532,2026-06-15 07:00:58+00,2026-06-15 07:00:58+00
+20,131,billing,"Ikeja, Adeola Odeku Street",Enugu,Kwara,,2026-07-20 08:15:32+00,2026-07-20 08:15:32+00
+21,558,billing,"Surulere, Ahmadu Bello Way",Ilorin,Edo,262657,2025-11-26 10:19:10+00,2025-11-26 10:19:10+00
+22,283,delivery,"Ikeja, Awolowo Road",Lagos,Rivers,316093,2025-05-27 09:31:48+00,2025-05-27 09:31:48+00
+23,69,delivery,"GRA, Adeola Odeku Street",Port Harcourt,Lagos,521806,2025-03-20 08:51:03+00,2025-03-20 08:51:03+00
+24,450,billing,"Ikeja, Herbert Macaulay Way",Enugu,Rivers,955414,2025-07-02 00:24:02+00,2025-07-02 00:24:02+00
+25,590,delivery,"Surulere, Airport Road",Ibadan,Rivers,,2025-09-05 16:47:44+00,2025-09-05 16:47:44+00
+26,424,delivery,"Ikeja, Herbert Macaulay Way",Kano,Kwara,149162,2025-08-22 09:44:37+00,2025-08-22 09:44:37+00
+27,353,billing,"Rumuola, Independence Layout",Kano,Kano,256467,2026-05-15 16:16:50+00,2026-05-15 16:16:50+00
+28,308,billing,"Rumuola, Marina Road",Port Harcourt,Rivers,415345,2025-10-20 09:43:35+00,2025-10-20 09:43:35+00
+29,148,billing,"Ikeja, Awolowo Road",Kano,Oyo,507287,2026-09-18 20:45:22+00,2026-09-18 20:45:22+00
+30,249,billing,"Wuse, Allen Avenue",Ilorin,Edo,,2025-07-18 01:27:48+00,2025-07-18 01:27:48+00
+31,95,billing,"Ikeja, Airport Road",Kano,Lagos,176320,2026-02-21 00:58:12+00,2026-02-21 00:58:12+00
+32,193,billing,"GRA, Ahmadu Bello Way",Benin City,Enugu,116079,2026-09-17 23:46:28+00,2026-09-17 23:46:28+00
+33,217,delivery,"GRA, Ahmadu Bello Way",Port Harcourt,Kano,350957,2025-05-28 14:17:54+00,2025-05-28 14:17:54+00
+34,566,delivery,"Bodija, Marina Road",Benin City,Enugu,374268,2025-09-07 19:20:17+00,2025-09-07 19:20:17+00
+35,369,billing,"GRA, Allen Avenue",Ilorin,Edo,,2026-02-03 07:35:35+00,2026-02-03 07:35:35+00
+36,209,delivery,"Bodija, Adeola Odeku Street",Port Harcourt,Oyo,117008,2025-10-15 22:26:26+00,2025-10-15 22:26:26+00
+37,268,billing,"Gwarinpa, Herbert Macaulay Way",Port Harcourt,Edo,341193,2026-03-06 18:28:30+00,2026-03-06 18:28:30+00
+38,389,billing,"GRA, Independence Layout",Enugu,Kwara,858706,2026-03-19 13:38:46+00,2026-03-19 13:38:46+00
+39,503,billing,"Wuse, Herbert Macaulay Way",Ibadan,Kwara,292989,2025-12-24 22:28:30+00,2025-12-24 22:28:30+00
+40,556,delivery,"Rumuola, Adeola Odeku Street",Abuja,Lagos,,2026-05-14 12:11:43+00,2026-05-14 12:11:43+00
+41,7,billing,"Surulere, Allen Avenue",Ibadan,Lagos,329345,2025-11-17 07:32:53+00,2025-11-17 07:32:53+00
+42,518,delivery,"Ikeja, Marina Road",Ilorin,Lagos,106934,2025-12-21 04:38:10+00,2025-12-21 04:38:10+00
+43,545,billing,"Ikeja, Adeola Odeku Street",Enugu,Enugu,117976,2026-03-05 11:22:52+00,2026-03-05 11:22:52+00
+44,515,billing,"Yaba, Allen Avenue",Abuja,Oyo,352675,2026-09-24 14:20:57+00,2026-09-24 14:20:57+00
+45,197,delivery,"Wuse, Airport Road",Kano,FCT,,2026-04-27 09:33:08+00,2026-04-27 09:33:08+00
+46,383,billing,"New Haven, Ahmadu Bello Way",Port Harcourt,Enugu,817270,2025-11-12 08:53:58+00,2025-11-12 08:53:58+00
+47,83,delivery,"Lekki, Awolowo Road",Kano,Kano,679550,2026-05-23 18:31:01+00,2026-05-23 18:31:01+00
+48,488,delivery,"Yaba, Allen Avenue",Ilorin,Kano,776235,2025-02-13 14:03:29+00,2025-02-13 14:03:29+00
+49,340,delivery,"Rumuola, Adeola Odeku Street",Port Harcourt,Rivers,825917,2026-03-16 12:19:55+00,2026-03-16 12:19:55+00
+50,581,delivery,"Ikeja, Allen Avenue",Enugu,Lagos,,2026-01-05 07:58:04+00,2026-01-05 07:58:04+00
+51,184,delivery,"Ikeja, Ahmadu Bello Way",Ibadan,Kano,180675,2026-10-23 13:07:10+00,2026-10-23 13:07:10+00
+52,307,billing,"New Haven, Awolowo Road",Benin City,Kano,892314,2025-05-07 04:17:31+00,2025-05-07 04:17:31+00
+53,144,delivery,"Rumuola, Independence Layout",Lagos,FCT,558321,2026-09-06 23:57:08+00,2026-09-06 23:57:08+00
+54,238,delivery,"Wuse, Awolowo Road",Benin City,Lagos,764927,2026-10-14 10:01:43+00,2026-10-14 10:01:43+00
+55,280,billing,"GRA, Ahmadu Bello Way",Benin City,Kano,,2026-09-01 14:23:45+00,2026-09-01 14:23:45+00
+56,443,billing,"Lekki, Airport Road",Port Harcourt,FCT,186024,2025-05-25 06:24:15+00,2025-05-25 06:24:15+00
+57,275,billing,"Yaba, Awolowo Road",Benin City,Edo,211727,2025-04-30 18:53:13+00,2025-04-30 18:53:13+00
+58,94,delivery,"GRA, Independence Layout",Enugu,FCT,238944,2025-01-05 00:50:45+00,2025-01-05 00:50:45+00
+59,90,billing,"GRA, Awolowo Road",Abuja,Lagos,193973,2025-05-26 13:14:09+00,2025-05-26 13:14:09+00
+60,363,delivery,"New Haven, Independence Layout",Kano,Lagos,,2026-03-07 11:24:21+00,2026-03-07 11:24:21+00
+61,299,billing,"Lekki, Ahmadu Bello Way",Ibadan,Kano,277736,2025-11-18 09:58:43+00,2025-11-18 09:58:43+00
+62,143,delivery,"Gwarinpa, Marina Road",Ibadan,FCT,275330,2025-07-28 21:00:46+00,2025-07-28 21:00:46+00
+63,446,billing,"Gwarinpa, Marina Road",Abuja,Edo,363927,2025-08-03 08:18:07+00,2025-08-03 08:18:07+00
+64,253,billing,"New Haven, Ahmadu Bello Way",Ilorin,FCT,242072,2026-07-14 22:32:23+00,2026-07-14 22:32:23+00
+65,312,billing,"Wuse, Awolowo Road",Benin City,Kwara,,2025-01-06 06:09:10+00,2025-01-06 06:09:10+00
+66,343,billing,"Gwarinpa, Independence Layout",Port Harcourt,Kwara,429446,2025-12-01 11:16:05+00,2025-12-01 11:16:05+00
+67,182,delivery,"Gwarinpa, Marina Road",Port Harcourt,Edo,494323,2025-11-06 07:43:25+00,2025-11-06 07:43:25+00
+68,288,billing,"Wuse, Allen Avenue",Port Harcourt,Oyo,814828,2026-09-27 04:33:39+00,2026-09-27 04:33:39+00
+69,564,billing,"Surulere, Marina Road",Enugu,FCT,958748,2025-01-21 21:45:09+00,2025-01-21 21:45:09+00
+70,419,billing,"Yaba, Airport Road",Port Harcourt,Enugu,,2026-06-07 17:12:45+00,2026-06-07 17:12:45+00
+71,158,billing,"Bodija, Allen Avenue",Ilorin,Kwara,710528,2026-07-10 12:58:21+00,2026-07-10 12:58:21+00
+72,411,billing,"Rumuola, Adeola Odeku Street",Benin City,FCT,214683,2026-02-20 01:19:49+00,2026-02-20 01:19:49+00
+73,255,delivery,"Yaba, Adeola Odeku Street",Kano,Edo,934909,2026-05-26 18:34:59+00,2026-05-26 18:34:59+00
+74,441,delivery,"Lekki, Airport Road",Port Harcourt,Rivers,567433,2025-03-24 06:56:58+00,2025-03-24 06:56:58+00
+75,384,billing,"New Haven, Herbert Macaulay Way",Benin City,Lagos,,2025-10-31 19:16:09+00,2025-10-31 19:16:09+00
+76,495,delivery,"Bodija, Allen Avenue",Abuja,Oyo,465250,2025-03-23 04:56:28+00,2025-03-23 04:56:28+00
+77,320,billing,"Surulere, Marina Road",Benin City,Kwara,202366,2025-09-24 11:13:35+00,2025-09-24 11:13:35+00
+78,449,billing,"Wuse, Allen Avenue",Enugu,Lagos,949542,2026-07-15 18:56:33+00,2026-07-15 18:56:33+00
+79,118,delivery,"Lekki, Herbert Macaulay Way",Port Harcourt,Oyo,678720,2025-01-18 13:01:01+00,2025-01-18 13:01:01+00
+80,164,billing,"GRA, Ahmadu Bello Way",Kano,Oyo,,2025-09-15 02:05:39+00,2025-09-15 02:05:39+00
+81,191,billing,"Bodija, Adeola Odeku Street",Port Harcourt,Kwara,720971,2026-05-13 11:23:29+00,2026-05-13 11:23:29+00
+82,440,delivery,"Surulere, Ahmadu Bello Way",Enugu,FCT,705394,2025-10-30 00:25:27+00,2025-10-30 00:25:27+00
+83,105,billing,"Wuse, Independence Layout",Port Harcourt,Kwara,219491,2026-09-13 23:48:14+00,2026-09-13 23:48:14+00
+84,269,billing,"Rumuola, Independence Layout",Kano,Kano,715520,2026-06-05 22:46:50+00,2026-06-05 22:46:50+00
+85,117,delivery,"GRA, Herbert Macaulay Way",Enugu,FCT,,2025-09-28 05:47:07+00,2025-09-28 05:47:07+00
+86,138,delivery,"Surulere, Airport Road",Abuja,Oyo,491440,2025-09-01 06:12:19+00,2025-09-01 06:12:19+00
+87,145,billing,"Bodija, Herbert Macaulay Way",Kano,Kano,294777,2026-02-01 18:27:56+00,2026-02-01 18:27:56+00
+88,499,billing,"Rumuola, Herbert Macaulay Way",Ilorin,Enugu,247112,2026-05-09 14:36:33+00,2026-05-09 14:36:33+00
+89,192,billing,"New Haven, Adeola Odeku Street",Benin City,Lagos,608150,2025-09-02 08:11:47+00,2025-09-02 08:11:47+00
+90,140,billing,"Rumuola, Marina Road",Kano,Kwara,,2025-06-01 13:27:31+00,2025-06-01 13:27:31+00
+91,426,billing,"GRA, Herbert Macaulay Way",Abuja,Lagos,934542,2026-07-06 14:00:47+00,2026-07-06 14:00:47+00
+92,226,delivery,"Gwarinpa, Ahmadu Bello Way",Enugu,Oyo,918666,2025-08-15 20:57:02+00,2025-08-15 20:57:02+00
+93,469,billing,"Rumuola, Allen Avenue",Abuja,Enugu,912765,2026-03-16 08:29:19+00,2026-03-16 08:29:19+00
+94,557,delivery,"Rumuola, Adeola Odeku Street",Ilorin,Rivers,545808,2026-10-02 11:06:13+00,2026-10-02 11:06:13+00
+95,105,billing,"Gwarinpa, Adeola Odeku Street",Ilorin,Enugu,,2026-07-26 15:49:25+00,2026-07-26 15:49:25+00
+96,357,delivery,"GRA, Allen Avenue",Port Harcourt,Rivers,950084,2026-11-01 16:33:57+00,2026-11-01 16:33:57+00
+97,360,billing,"Yaba, Herbert Macaulay Way",Port Harcourt,Rivers,944566,2026-10-31 19:06:39+00,2026-10-31 19:06:39+00
+98,61,delivery,"Rumuola, Airport Road",Ibadan,Edo,838254,2026-03-19 18:57:21+00,2026-03-19 18:57:21+00
+99,300,delivery,"Rumuola, Allen Avenue",Ibadan,Kano,162166,2025-08-13 17:33:45+00,2025-08-13 17:33:45+00
+100,284,billing,"Yaba, Ahmadu Bello Way",Ibadan,Edo,,2026-11-05 10:56:18+00,2026-11-05 10:56:18+00
+101,254,billing,"GRA, Herbert Macaulay Way",Enugu,Kano,493397,2026-08-15 10:53:47+00,2026-08-15 10:53:47+00
+102,463,delivery,"Bodija, Airport Road",Benin City,Kwara,611752,2025-02-28 15:43:31+00,2025-02-28 15:43:31+00
+103,336,delivery,"Lekki, Marina Road",Benin City,FCT,934329,2026-03-29 00:26:15+00,2026-03-29 00:26:15+00
+104,548,billing,"Bodija, Ahmadu Bello Way",Ilorin,Enugu,438549,2025-11-05 21:57:40+00,2025-11-05 21:57:40+00
+105,291,billing,"New Haven, Marina Road",Benin City,Lagos,,2025-09-20 08:12:44+00,2025-09-20 08:12:44+00
+106,48,billing,"Ikeja, Allen Avenue",Ibadan,Kwara,578694,2025-03-19 08:12:27+00,2025-03-19 08:12:27+00
+107,1,billing,"Yaba, Airport Road",Ibadan,Enugu,197875,2025-11-29 06:45:25+00,2025-11-29 06:45:25+00
+108,370,delivery,"Wuse, Herbert Macaulay Way",Lagos,Kano,755994,2025-07-14 11:35:40+00,2025-07-14 11:35:40+00
+109,313,billing,"Bodija, Allen Avenue",Abuja,Lagos,323789,2026-07-18 21:24:14+00,2026-07-18 21:24:14+00
+110,489,billing,"New Haven, Ahmadu Bello Way",Ilorin,Lagos,,2025-03-02 12:52:59+00,2025-03-02 12:52:59+00
+111,9,delivery,"Lekki, Awolowo Road",Ibadan,Kwara,174269,2026-06-25 06:52:11+00,2026-06-25 06:52:11+00
+112,235,delivery,"Lekki, Allen Avenue",Benin City,Edo,413792,2025-10-25 12:56:27+00,2025-10-25 12:56:27+00
+113,141,billing,"Yaba, Allen Avenue",Lagos,Oyo,561478,2025-10-25 06:26:14+00,2025-10-25 06:26:14+00
+114,360,billing,"Yaba, Awolowo Road",Ilorin,Rivers,190899,2026-07-16 03:06:32+00,2026-07-16 03:06:32+00
+115,103,delivery,"New Haven, Awolowo Road",Benin City,Kano,,2025-04-19 18:02:02+00,2025-04-19 18:02:02+00
+116,323,billing,"Surulere, Airport Road",Abuja,Rivers,680279,2026-09-07 10:44:16+00,2026-09-07 10:44:16+00
+117,292,delivery,"Gwarinpa, Ahmadu Bello Way",Port Harcourt,Kano,409899,2026-08-29 01:02:48+00,2026-08-29 01:02:48+00
+118,56,billing,"GRA, Awolowo Road",Abuja,Rivers,623851,2026-09-01 19:07:14+00,2026-09-01 19:07:14+00
+119,73,delivery,"Wuse, Independence Layout",Ibadan,Kano,979728,2026-02-15 07:58:26+00,2026-02-15 07:58:26+00
+120,583,delivery,"Rumuola, Herbert Macaulay Way",Ilorin,FCT,,2025-11-23 21:27:53+00,2025-11-23 21:27:53+00
+121,18,delivery,"Ikeja, Airport Road",Port Harcourt,Lagos,163407,2026-04-02 05:14:57+00,2026-04-02 05:14:57+00
+122,408,delivery,"Rumuola, Awolowo Road",Kano,Kano,186432,2026-01-29 11:54:22+00,2026-01-29 11:54:22+00
+123,550,billing,"Gwarinpa, Allen Avenue",Enugu,FCT,636142,2026-02-22 14:37:20+00,2026-02-22 14:37:20+00
+124,209,billing,"Rumuola, Independence Layout",Kano,FCT,425237,2026-09-20 15:19:54+00,2026-09-20 15:19:54+00
+125,448,billing,"Ikeja, Ahmadu Bello Way",Abuja,Kano,,2026-07-21 23:24:37+00,2026-07-21 23:24:37+00
+126,119,delivery,"Gwarinpa, Herbert Macaulay Way",Abuja,Lagos,842288,2025-12-19 03:27:49+00,2025-12-19 03:27:49+00
+127,141,delivery,"Yaba, Marina Road",Benin City,Enugu,275074,2026-06-29 20:54:02+00,2026-06-29 20:54:02+00
+128,381,delivery,"Lekki, Adeola Odeku Street",Benin City,Kano,385193,2025-04-09 14:09:28+00,2025-04-09 14:09:28+00
+129,537,delivery,"New Haven, Allen Avenue",Ilorin,Kwara,635594,2025-02-19 14:39:36+00,2025-02-19 14:39:36+00
+130,369,billing,"New Haven, Herbert Macaulay Way",Benin City,Oyo,,2025-02-13 01:27:35+00,2025-02-13 01:27:35+00
+131,262,delivery,"New Haven, Allen Avenue",Port Harcourt,Lagos,146178,2026-08-24 15:53:47+00,2026-08-24 15:53:47+00
+132,13,delivery,"GRA, Independence Layout",Kano,Oyo,287655,2025-07-09 22:46:10+00,2025-07-09 22:46:10+00
+133,37,billing,"Surulere, Independence Layout",Port Harcourt,Kano,855277,2026-03-06 10:08:47+00,2026-03-06 10:08:47+00
+134,328,delivery,"New Haven, Independence Layout",Abuja,Lagos,288057,2025-07-30 16:36:53+00,2025-07-30 16:36:53+00
+135,229,delivery,"Bodija, Allen Avenue",Ilorin,Enugu,,2026-09-17 17:56:50+00,2026-09-17 17:56:50+00
+136,319,delivery,"Rumuola, Marina Road",Lagos,Edo,310419,2025-09-12 05:19:53+00,2025-09-12 05:19:53+00
+137,299,delivery,"New Haven, Ahmadu Bello Way",Ilorin,Edo,720433,2026-03-14 22:07:09+00,2026-03-14 22:07:09+00
+138,506,billing,"Rumuola, Ahmadu Bello Way",Ibadan,Lagos,529955,2026-08-24 02:33:18+00,2026-08-24 02:33:18+00
+139,25,delivery,"Ikeja, Independence Layout",Lagos,Kano,873936,2025-06-30 23:23:33+00,2025-06-30 23:23:33+00
+140,315,billing,"Rumuola, Ahmadu Bello Way",Kano,Kwara,,2025-03-22 17:45:00+00,2025-03-22 17:45:00+00
+141,62,delivery,"Lekki, Adeola Odeku Street",Port Harcourt,Kano,834892,2025-04-21 14:02:02+00,2025-04-21 14:02:02+00
+142,382,delivery,"New Haven, Allen Avenue",Ibadan,Kano,178466,2025-12-23 02:16:37+00,2025-12-23 02:16:37+00
+143,582,billing,"Yaba, Ahmadu Bello Way",Enugu,Enugu,430311,2025-02-18 09:02:12+00,2025-02-18 09:02:12+00
+144,403,delivery,"Wuse, Marina Road",Enugu,Rivers,178316,2026-06-29 06:28:19+00,2026-06-29 06:28:19+00
+145,208,delivery,"Yaba, Allen Avenue",Ibadan,Kwara,,2025-04-16 17:18:31+00,2025-04-16 17:18:31+00
+146,478,billing,"Lekki, Independence Layout",Port Harcourt,Kwara,423285,2025-09-01 22:00:17+00,2025-09-01 22:00:17+00
+147,475,delivery,"Lekki, Herbert Macaulay Way",Enugu,Lagos,325466,2025-07-25 20:06:20+00,2025-07-25 20:06:20+00
+148,336,delivery,"Surulere, Independence Layout",Kano,Lagos,810079,2025-04-26 04:57:21+00,2025-04-26 04:57:21+00
+149,307,billing,"Ikeja, Awolowo Road",Ilorin,Rivers,199327,2025-07-22 01:51:37+00,2025-07-22 01:51:37+00
+150,474,billing,"Lekki, Adeola Odeku Street",Lagos,Rivers,,2025-03-21 03:41:26+00,2025-03-21 03:41:26+00
+151,134,billing,"Wuse, Allen Avenue",Enugu,FCT,122860,2025-06-03 21:28:02+00,2025-06-03 21:28:02+00
+152,67,billing,"Yaba, Allen Avenue",Benin City,FCT,144771,2025-06-03 14:20:00+00,2025-06-03 14:20:00+00
+153,473,billing,"New Haven, Awolowo Road",Kano,Kwara,130915,2025-02-09 07:57:18+00,2025-02-09 07:57:18+00
+154,392,billing,"Yaba, Independence Layout",Port Harcourt,Oyo,388340,2026-06-15 16:00:42+00,2026-06-15 16:00:42+00
+155,287,billing,"Ikeja, Ahmadu Bello Way",Enugu,Kwara,,2025-12-13 10:15:20+00,2025-12-13 10:15:20+00
+156,422,billing,"Ikeja, Allen Avenue",Enugu,Kano,243903,2026-11-17 16:11:07+00,2026-11-17 16:11:07+00
+157,430,billing,"Rumuola, Adeola Odeku Street",Kano,Edo,602986,2025-06-04 22:09:46+00,2025-06-04 22:09:46+00
+158,558,billing,"Wuse, Independence Layout",Kano,Enugu,288551,2026-08-30 23:00:22+00,2026-08-30 23:00:22+00
+159,27,billing,"Ikeja, Airport Road",Lagos,Kwara,655150,2025-09-05 16:18:31+00,2025-09-05 16:18:31+00
+160,367,billing,"Yaba, Allen Avenue",Port Harcourt,Rivers,,2026-08-19 14:58:26+00,2026-08-19 14:58:26+00
+161,273,delivery,"Surulere, Awolowo Road",Benin City,Oyo,284655,2026-02-19 12:41:40+00,2026-02-19 12:41:40+00
+162,243,delivery,"Wuse, Adeola Odeku Street",Benin City,Oyo,690463,2026-04-06 05:21:51+00,2026-04-06 05:21:51+00
+163,193,billing,"Rumuola, Airport Road",Ibadan,Kwara,139808,2026-10-12 21:09:34+00,2026-10-12 21:09:34+00
+164,93,billing,"New Haven, Ahmadu Bello Way",Lagos,Kwara,100717,2025-02-13 15:02:49+00,2025-02-13 15:02:49+00
+165,340,billing,"Yaba, Independence Layout",Ibadan,Edo,,2026-04-23 00:18:06+00,2026-04-23 00:18:06+00
+166,61,billing,"New Haven, Herbert Macaulay Way",Abuja,Edo,176055,2025-01-18 00:29:09+00,2025-01-18 00:29:09+00
+167,383,billing,"New Haven, Allen Avenue",Benin City,Enugu,438274,2026-07-02 05:32:25+00,2026-07-02 05:32:25+00
+168,140,billing,"GRA, Independence Layout",Ibadan,Edo,334082,2025-05-03 08:05:06+00,2025-05-03 08:05:06+00
+169,180,delivery,"Gwarinpa, Herbert Macaulay Way",Ibadan,Lagos,836110,2025-10-21 21:35:27+00,2025-10-21 21:35:27+00
+170,587,delivery,"Yaba, Independence Layout",Port Harcourt,FCT,,2025-11-01 03:58:46+00,2025-11-01 03:58:46+00
+171,509,delivery,"Lekki, Ahmadu Bello Way",Benin City,Edo,276043,2025-04-20 05:46:56+00,2025-04-20 05:46:56+00
+172,91,delivery,"GRA, Adeola Odeku Street",Enugu,Rivers,361663,2026-10-01 04:53:10+00,2026-10-01 04:53:10+00
+173,70,delivery,"Lekki, Adeola Odeku Street",Lagos,Kano,559508,2025-09-30 05:26:32+00,2025-09-30 05:26:32+00
+174,430,billing,"GRA, Awolowo Road",Benin City,Kano,206356,2025-05-10 04:46:23+00,2025-05-10 04:46:23+00
+175,491,billing,"Yaba, Marina Road",Abuja,Lagos,,2026-09-05 14:59:33+00,2026-09-05 14:59:33+00
+176,302,delivery,"Gwarinpa, Allen Avenue",Abuja,Edo,278369,2025-01-16 14:16:51+00,2025-01-16 14:16:51+00
+177,385,delivery,"Rumuola, Allen Avenue",Benin City,Kwara,838727,2025-05-05 23:28:37+00,2025-05-05 23:28:37+00
+178,32,billing,"New Haven, Awolowo Road",Ibadan,Lagos,206177,2025-12-02 00:26:58+00,2025-12-02 00:26:58+00
+179,340,billing,"Bodija, Airport Road",Enugu,Enugu,349088,2025-06-09 15:44:18+00,2025-06-09 15:44:18+00
+180,99,billing,"New Haven, Marina Road",Ibadan,Lagos,,2025-02-08 13:16:18+00,2025-02-08 13:16:18+00
+181,370,billing,"Lekki, Airport Road",Ilorin,Rivers,201699,2025-01-03 23:07:38+00,2025-01-03 23:07:38+00
+182,27,billing,"Gwarinpa, Allen Avenue",Ilorin,FCT,423332,2025-06-10 17:52:59+00,2025-06-10 17:52:59+00
+183,408,billing,"Gwarinpa, Allen Avenue",Kano,Oyo,489044,2026-01-01 19:02:27+00,2026-01-01 19:02:27+00
+184,391,billing,"GRA, Adeola Odeku Street",Enugu,Kwara,587649,2025-10-14 22:08:46+00,2025-10-14 22:08:46+00
+185,270,delivery,"New Haven, Adeola Odeku Street",Ibadan,FCT,,2025-06-25 17:27:42+00,2025-06-25 17:27:42+00
+186,88,delivery,"Rumuola, Awolowo Road",Port Harcourt,Lagos,505911,2026-06-03 23:03:15+00,2026-06-03 23:03:15+00
+187,536,billing,"New Haven, Ahmadu Bello Way",Ilorin,Enugu,182791,2025-11-22 03:52:02+00,2025-11-22 03:52:02+00
+188,405,delivery,"Rumuola, Herbert Macaulay Way",Abuja,Kwara,281277,2026-12-03 04:59:12+00,2026-12-03 04:59:12+00
+189,172,billing,"Yaba, Adeola Odeku Street",Kano,FCT,816309,2025-06-14 13:55:07+00,2025-06-14 13:55:07+00
+190,446,billing,"New Haven, Airport Road",Benin City,FCT,,2025-06-06 20:02:53+00,2025-06-06 20:02:53+00
+191,90,billing,"Rumuola, Independence Layout",Enugu,Kwara,112965,2025-10-29 10:41:33+00,2025-10-29 10:41:33+00
+192,536,billing,"Lekki, Awolowo Road",Ibadan,Oyo,694117,2026-08-31 03:40:36+00,2026-08-31 03:40:36+00
+193,597,delivery,"Lekki, Allen Avenue",Enugu,Edo,530850,2026-08-13 01:10:44+00,2026-08-13 01:10:44+00
+194,271,billing,"New Haven, Marina Road",Lagos,Oyo,388793,2025-10-25 12:26:52+00,2025-10-25 12:26:52+00
+195,413,billing,"Ikeja, Awolowo Road",Benin City,Rivers,,2025-04-22 17:36:29+00,2025-04-22 17:36:29+00
+196,51,billing,"Gwarinpa, Independence Layout",Lagos,Edo,957092,2026-08-03 05:47:03+00,2026-08-03 05:47:03+00
+197,311,delivery,"GRA, Allen Avenue",Port Harcourt,Oyo,415077,2025-08-30 12:30:54+00,2025-08-30 12:30:54+00
+198,454,delivery,"Gwarinpa, Awolowo Road",Abuja,Rivers,563174,2026-08-25 04:58:54+00,2026-08-25 04:58:54+00
+199,217,billing,"GRA, Independence Layout",Lagos,Oyo,168805,2026-10-02 23:54:12+00,2026-10-02 23:54:12+00
+200,319,billing,"Yaba, Adeola Odeku Street",Ibadan,Rivers,,2026-07-06 03:19:56+00,2026-07-06 03:19:56+00
+201,206,delivery,"Surulere, Adeola Odeku Street",Ilorin,Lagos,477881,2026-10-13 02:22:34+00,2026-10-13 02:22:34+00
+202,204,delivery,"GRA, Awolowo Road",Abuja,Lagos,353691,2025-08-01 19:18:38+00,2025-08-01 19:18:38+00
+203,382,billing,"Yaba, Marina Road",Benin City,Edo,271457,2026-01-15 15:38:42+00,2026-01-15 15:38:42+00
+204,265,delivery,"Gwarinpa, Adeola Odeku Street",Kano,Lagos,270821,2026-08-05 17:38:50+00,2026-08-05 17:38:50+00
+205,586,billing,"Surulere, Ahmadu Bello Way",Port Harcourt,Enugu,,2026-08-29 17:05:14+00,2026-08-29 17:05:14+00
+206,420,delivery,"Ikeja, Marina Road",Ibadan,Oyo,730344,2026-02-03 16:15:20+00,2026-02-03 16:15:20+00
+207,9,delivery,"New Haven, Airport Road",Enugu,Kano,494764,2025-06-23 19:22:32+00,2025-06-23 19:22:32+00
+208,358,delivery,"Surulere, Marina Road",Enugu,Kano,712880,2025-12-23 12:20:35+00,2025-12-23 12:20:35+00
+209,105,delivery,"Rumuola, Airport Road",Enugu,FCT,605140,2025-01-06 16:58:07+00,2025-01-06 16:58:07+00
+210,66,delivery,"Wuse, Airport Road",Enugu,Enugu,,2025-09-19 04:46:53+00,2025-09-19 04:46:53+00
+211,193,billing,"Ikeja, Awolowo Road",Benin City,Oyo,856321,2025-04-27 10:53:04+00,2025-04-27 10:53:04+00
+212,27,billing,"Gwarinpa, Airport Road",Kano,Kano,507136,2026-05-25 01:33:07+00,2026-05-25 01:33:07+00
+213,37,billing,"Wuse, Ahmadu Bello Way",Ilorin,Edo,631959,2026-03-29 20:20:58+00,2026-03-29 20:20:58+00
+214,308,billing,"Rumuola, Herbert Macaulay Way",Enugu,FCT,593650,2026-10-19 15:45:25+00,2026-10-19 15:45:25+00
+215,132,delivery,"Rumuola, Herbert Macaulay Way",Benin City,FCT,,2026-07-30 11:43:45+00,2026-07-30 11:43:45+00
+216,228,billing,"Gwarinpa, Awolowo Road",Benin City,Edo,373217,2025-10-03 22:57:45+00,2025-10-03 22:57:45+00
+217,600,billing,"Lekki, Marina Road",Lagos,FCT,595159,2025-08-17 09:30:36+00,2025-08-17 09:30:36+00
+218,200,delivery,"Bodija, Airport Road",Kano,Lagos,258103,2026-01-24 17:34:28+00,2026-01-24 17:34:28+00
+219,141,delivery,"Bodija, Marina Road",Ibadan,Edo,850433,2025-06-05 13:47:56+00,2025-06-05 13:47:56+00
+220,185,delivery,"GRA, Independence Layout",Ibadan,Edo,,2026-08-29 00:30:57+00,2026-08-29 00:30:57+00
+221,60,billing,"Gwarinpa, Ahmadu Bello Way",Ibadan,Oyo,613359,2025-01-04 15:51:57+00,2025-01-04 15:51:57+00
+222,91,billing,"Bodija, Awolowo Road",Kano,Kwara,501937,2025-04-11 12:18:06+00,2025-04-11 12:18:06+00
+223,5,billing,"Wuse, Adeola Odeku Street",Benin City,Rivers,118787,2025-01-30 07:15:03+00,2025-01-30 07:15:03+00
+224,5,billing,"Surulere, Independence Layout",Enugu,Oyo,207698,2026-05-02 18:17:27+00,2026-05-02 18:17:27+00
+225,393,delivery,"Yaba, Allen Avenue",Lagos,Enugu,,2026-01-26 22:52:19+00,2026-01-26 22:52:19+00
+226,298,delivery,"Bodija, Herbert Macaulay Way",Benin City,Kwara,476702,2025-12-21 03:04:56+00,2025-12-21 03:04:56+00
+227,193,billing,"Ikeja, Ahmadu Bello Way",Port Harcourt,Oyo,321450,2025-05-09 01:39:04+00,2025-05-09 01:39:04+00
+228,23,billing,"Lekki, Independence Layout",Lagos,Kano,771426,2026-04-04 00:40:16+00,2026-04-04 00:40:16+00
+229,262,delivery,"New Haven, Adeola Odeku Street",Abuja,Lagos,150579,2026-08-23 01:08:08+00,2026-08-23 01:08:08+00
+230,119,billing,"Bodija, Allen Avenue",Enugu,Kwara,,2025-11-20 17:15:34+00,2025-11-20 17:15:34+00
+231,157,delivery,"Gwarinpa, Awolowo Road",Abuja,Enugu,753051,2025-06-09 14:42:10+00,2025-06-09 14:42:10+00
+232,141,delivery,"Rumuola, Allen Avenue",Enugu,FCT,922881,2025-11-22 07:28:40+00,2025-11-22 07:28:40+00
+233,109,billing,"New Haven, Ahmadu Bello Way",Enugu,Rivers,475309,2026-01-22 14:31:43+00,2026-01-22 14:31:43+00
+234,420,billing,"Ikeja, Marina Road",Port Harcourt,Kwara,446664,2025-08-18 09:44:43+00,2025-08-18 09:44:43+00
+235,241,delivery,"Lekki, Allen Avenue",Ilorin,Oyo,,2025-01-03 03:02:24+00,2025-01-03 03:02:24+00
+236,93,delivery,"Lekki, Airport Road",Port Harcourt,Kwara,410402,2026-08-29 11:25:19+00,2026-08-29 11:25:19+00
+237,271,delivery,"Lekki, Herbert Macaulay Way",Lagos,Enugu,477713,2025-12-27 14:45:26+00,2025-12-27 14:45:26+00
+238,321,delivery,"Lekki, Adeola Odeku Street",Lagos,Oyo,795579,2025-11-27 21:07:34+00,2025-11-27 21:07:34+00
+239,175,delivery,"GRA, Airport Road",Abuja,Edo,954552,2025-09-13 06:40:54+00,2025-09-13 06:40:54+00
+240,351,delivery,"Bodija, Awolowo Road",Ilorin,Enugu,,2025-05-23 00:55:59+00,2025-05-23 00:55:59+00
+241,395,billing,"Bodija, Herbert Macaulay Way",Abuja,Oyo,829988,2026-06-20 20:42:48+00,2026-06-20 20:42:48+00
+242,61,billing,"Lekki, Awolowo Road",Ilorin,Kwara,290066,2026-10-18 19:49:19+00,2026-10-18 19:49:19+00
+243,389,delivery,"New Haven, Adeola Odeku Street",Ibadan,Kwara,611834,2026-08-29 04:40:30+00,2026-08-29 04:40:30+00
+244,116,billing,"GRA, Adeola Odeku Street",Abuja,Enugu,786790,2026-11-21 09:57:00+00,2026-11-21 09:57:00+00
+245,322,billing,"Wuse, Allen Avenue",Kano,Rivers,,2025-01-10 14:24:39+00,2025-01-10 14:24:39+00
+246,494,billing,"Yaba, Adeola Odeku Street",Lagos,Oyo,630127,2025-09-26 13:14:15+00,2025-09-26 13:14:15+00
+247,481,billing,"Yaba, Allen Avenue",Ilorin,Edo,352594,2026-10-24 16:01:45+00,2026-10-24 16:01:45+00
+248,339,delivery,"Rumuola, Ahmadu Bello Way",Kano,Kano,956795,2025-08-05 01:13:29+00,2025-08-05 01:13:29+00
+249,241,billing,"GRA, Marina Road",Abuja,Kwara,568785,2025-03-03 05:30:31+00,2025-03-03 05:30:31+00
+250,324,billing,"Ikeja, Allen Avenue",Kano,Kano,,2025-04-03 04:51:21+00,2025-04-03 04:51:21+00
+251,37,delivery,"Lekki, Airport Road",Port Harcourt,Kwara,457412,2026-03-09 17:40:29+00,2026-03-09 17:40:29+00
+252,373,delivery,"Surulere, Marina Road",Benin City,Kwara,851471,2026-10-04 00:54:43+00,2026-10-04 00:54:43+00
+253,373,billing,"Lekki, Allen Avenue",Port Harcourt,Lagos,457939,2026-07-11 01:35:41+00,2026-07-11 01:35:41+00
+254,364,delivery,"Rumuola, Independence Layout",Abuja,Lagos,272130,2026-10-07 14:09:24+00,2026-10-07 14:09:24+00
+255,505,billing,"Lekki, Airport Road",Port Harcourt,Rivers,,2025-04-20 02:09:45+00,2025-04-20 02:09:45+00
+256,124,billing,"Surulere, Marina Road",Port Harcourt,Edo,213001,2026-10-24 22:03:16+00,2026-10-24 22:03:16+00
+257,425,delivery,"GRA, Marina Road",Ibadan,Kwara,104549,2025-02-06 02:49:46+00,2025-02-06 02:49:46+00
+258,544,delivery,"Rumuola, Awolowo Road",Ilorin,Oyo,825424,2026-07-26 20:01:20+00,2026-07-26 20:01:20+00
+259,593,billing,"Lekki, Awolowo Road",Benin City,Kano,539002,2025-05-15 21:04:32+00,2025-05-15 21:04:32+00
+260,255,billing,"Wuse, Airport Road",Ilorin,Oyo,,2025-08-01 12:11:48+00,2025-08-01 12:11:48+00
+261,142,delivery,"Rumuola, Independence Layout",Port Harcourt,Rivers,319900,2025-11-17 14:07:59+00,2025-11-17 14:07:59+00
+262,298,delivery,"Yaba, Herbert Macaulay Way",Benin City,FCT,897731,2026-06-18 07:21:44+00,2026-06-18 07:21:44+00
+263,361,billing,"New Haven, Awolowo Road",Enugu,Kano,947569,2026-03-13 17:39:46+00,2026-03-13 17:39:46+00
+264,14,delivery,"Ikeja, Awolowo Road",Ibadan,Lagos,802813,2026-02-11 00:23:35+00,2026-02-11 00:23:35+00
+265,58,delivery,"Yaba, Airport Road",Enugu,Oyo,,2025-06-05 06:27:04+00,2025-06-05 06:27:04+00
+266,64,delivery,"Surulere, Adeola Odeku Street",Benin City,Kwara,207459,2026-06-21 09:37:15+00,2026-06-21 09:37:15+00
+267,576,billing,"Rumuola, Awolowo Road",Port Harcourt,Enugu,826597,2026-11-03 17:48:49+00,2026-11-03 17:48:49+00
+268,49,billing,"Bodija, Independence Layout",Lagos,Lagos,879795,2025-10-24 09:12:56+00,2025-10-24 09:12:56+00
+269,258,billing,"Surulere, Independence Layout",Port Harcourt,Rivers,408468,2025-06-07 17:49:12+00,2025-06-07 17:49:12+00
+270,460,delivery,"Yaba, Herbert Macaulay Way",Abuja,Kano,,2025-05-18 19:27:30+00,2025-05-18 19:27:30+00
+271,42,delivery,"Rumuola, Airport Road",Ibadan,Oyo,712354,2025-11-29 19:57:52+00,2025-11-29 19:57:52+00
+272,262,delivery,"GRA, Herbert Macaulay Way",Lagos,Oyo,438303,2025-01-05 09:13:58+00,2025-01-05 09:13:58+00
+273,53,delivery,"GRA, Independence Layout",Abuja,Edo,650917,2026-08-24 22:05:07+00,2026-08-24 22:05:07+00
+274,226,delivery,"Rumuola, Herbert Macaulay Way",Kano,Kano,196412,2025-05-23 19:34:06+00,2025-05-23 19:34:06+00
+275,358,billing,"Wuse, Independence Layout",Benin City,Enugu,,2025-06-21 19:25:51+00,2025-06-21 19:25:51+00
+276,224,billing,"Rumuola, Adeola Odeku Street",Abuja,Edo,567316,2026-08-08 14:31:08+00,2026-08-08 14:31:08+00
+277,247,billing,"Ikeja, Independence Layout",Kano,FCT,504621,2026-12-04 13:02:09+00,2026-12-04 13:02:09+00
+278,263,delivery,"Ikeja, Independence Layout",Ilorin,Kwara,145982,2026-02-24 14:45:12+00,2026-02-24 14:45:12+00
+279,304,billing,"Wuse, Allen Avenue",Abuja,Oyo,910884,2026-11-29 17:10:58+00,2026-11-29 17:10:58+00
+280,551,delivery,"Lekki, Ahmadu Bello Way",Port Harcourt,Kano,,2026-02-19 03:40:37+00,2026-02-19 03:40:37+00
+281,107,billing,"Lekki, Herbert Macaulay Way",Lagos,Kwara,851691,2025-06-09 16:16:51+00,2025-06-09 16:16:51+00
+282,340,delivery,"Lekki, Adeola Odeku Street",Ibadan,Enugu,685194,2025-01-30 10:15:07+00,2025-01-30 10:15:07+00
+283,73,billing,"Gwarinpa, Awolowo Road",Kano,Kwara,760831,2026-03-23 14:04:26+00,2026-03-23 14:04:26+00
+284,415,delivery,"Ikeja, Awolowo Road",Abuja,Lagos,772581,2025-12-03 08:10:18+00,2025-12-03 08:10:18+00
+285,65,delivery,"Lekki, Independence Layout",Abuja,Enugu,,2026-08-11 04:07:36+00,2026-08-11 04:07:36+00
+286,309,delivery,"Gwarinpa, Marina Road",Kano,Kano,962058,2026-04-17 03:12:24+00,2026-04-17 03:12:24+00
+287,32,billing,"Rumuola, Ahmadu Bello Way",Ibadan,Kano,935475,2026-01-04 03:46:14+00,2026-01-04 03:46:14+00
+288,559,billing,"Gwarinpa, Independence Layout",Lagos,Oyo,229222,2025-08-18 02:47:49+00,2025-08-18 02:47:49+00
+289,43,billing,"Rumuola, Allen Avenue",Enugu,Rivers,884646,2025-01-04 21:45:46+00,2025-01-04 21:45:46+00
+290,353,billing,"Rumuola, Herbert Macaulay Way",Ibadan,Oyo,,2025-06-14 11:03:45+00,2025-06-14 11:03:45+00
+291,227,delivery,"Surulere, Allen Avenue",Ibadan,Lagos,887525,2026-04-25 03:34:06+00,2026-04-25 03:34:06+00
+292,563,delivery,"Gwarinpa, Allen Avenue",Enugu,FCT,307008,2025-12-25 06:36:23+00,2025-12-25 06:36:23+00
+293,595,delivery,"Wuse, Herbert Macaulay Way",Port Harcourt,FCT,398988,2026-01-14 09:53:14+00,2026-01-14 09:53:14+00
+294,72,billing,"Wuse, Marina Road",Ilorin,Edo,746282,2026-12-01 03:25:36+00,2026-12-01 03:25:36+00
+295,314,billing,"New Haven, Independence Layout",Benin City,Kano,,2026-06-23 14:59:47+00,2026-06-23 14:59:47+00
+296,173,delivery,"Surulere, Ahmadu Bello Way",Kano,Enugu,476949,2025-01-04 18:04:22+00,2025-01-04 18:04:22+00
+297,138,delivery,"GRA, Marina Road",Ilorin,Edo,912403,2026-06-12 20:17:33+00,2026-06-12 20:17:33+00
+298,313,delivery,"Yaba, Allen Avenue",Enugu,Oyo,664782,2026-01-14 05:48:16+00,2026-01-14 05:48:16+00
+299,202,delivery,"Lekki, Adeola Odeku Street",Lagos,Kano,906565,2025-07-24 11:02:58+00,2025-07-24 11:02:58+00
+300,218,delivery,"Rumuola, Airport Road",Ilorin,Oyo,,2026-12-05 22:43:23+00,2026-12-05 22:43:23+00
+301,375,billing,"New Haven, Airport Road",Ibadan,Kwara,625466,2025-11-01 20:41:58+00,2025-11-01 20:41:58+00
+302,523,billing,"Wuse, Adeola Odeku Street",Port Harcourt,Oyo,893989,2025-03-12 08:02:57+00,2025-03-12 08:02:57+00
+303,527,billing,"Yaba, Herbert Macaulay Way",Ibadan,Kwara,476225,2025-04-20 00:41:57+00,2025-04-20 00:41:57+00
+304,42,billing,"Surulere, Allen Avenue",Enugu,Edo,345387,2025-06-19 23:05:02+00,2025-06-19 23:05:02+00
+305,44,billing,"Rumuola, Independence Layout",Kano,Kwara,,2026-06-04 07:20:20+00,2026-06-04 07:20:20+00
+306,466,delivery,"Ikeja, Independence Layout",Abuja,Enugu,975428,2026-11-16 17:19:12+00,2026-11-16 17:19:12+00
+307,270,billing,"Bodija, Awolowo Road",Benin City,FCT,641761,2026-03-26 10:28:18+00,2026-03-26 10:28:18+00
+308,258,billing,"Rumuola, Awolowo Road",Benin City,Edo,610512,2025-10-20 07:16:36+00,2025-10-20 07:16:36+00
+309,494,delivery,"Rumuola, Herbert Macaulay Way",Ilorin,Oyo,341163,2026-11-21 02:05:01+00,2026-11-21 02:05:01+00
+310,79,delivery,"Surulere, Herbert Macaulay Way",Ibadan,Oyo,,2026-02-04 15:44:40+00,2026-02-04 15:44:40+00
+311,371,delivery,"Surulere, Awolowo Road",Benin City,FCT,604907,2026-04-13 14:28:16+00,2026-04-13 14:28:16+00
+312,491,billing,"New Haven, Herbert Macaulay Way",Kano,Lagos,355507,2026-01-08 01:36:06+00,2026-01-08 01:36:06+00
+313,45,billing,"Yaba, Adeola Odeku Street",Ibadan,Lagos,274422,2025-04-10 07:57:04+00,2025-04-10 07:57:04+00
+314,265,billing,"New Haven, Adeola Odeku Street",Enugu,FCT,327115,2025-05-20 20:08:34+00,2025-05-20 20:08:34+00
+315,460,billing,"GRA, Herbert Macaulay Way",Port Harcourt,Kano,,2026-04-17 02:27:43+00,2026-04-17 02:27:43+00
+316,147,billing,"New Haven, Airport Road",Ibadan,Edo,575498,2026-09-10 04:43:01+00,2026-09-10 04:43:01+00
+317,71,billing,"Bodija, Herbert Macaulay Way",Abuja,Lagos,312178,2025-06-28 12:02:22+00,2025-06-28 12:02:22+00
+318,536,billing,"Yaba, Allen Avenue",Ibadan,Kwara,744611,2026-10-30 15:57:01+00,2026-10-30 15:57:01+00
+319,40,delivery,"Lekki, Marina Road",Ibadan,Lagos,912511,2026-11-13 18:29:42+00,2026-11-13 18:29:42+00
+320,442,billing,"Wuse, Adeola Odeku Street",Kano,Rivers,,2026-02-10 11:36:35+00,2026-02-10 11:36:35+00
+321,494,billing,"Wuse, Allen Avenue",Kano,Oyo,366882,2026-09-06 06:22:58+00,2026-09-06 06:22:58+00
+322,489,billing,"Lekki, Airport Road",Kano,Enugu,298203,2026-08-18 20:38:40+00,2026-08-18 20:38:40+00
+323,6,delivery,"New Haven, Allen Avenue",Lagos,Kano,786342,2026-07-05 19:29:32+00,2026-07-05 19:29:32+00
+324,211,delivery,"Bodija, Independence Layout",Abuja,Oyo,546769,2026-06-19 04:54:04+00,2026-06-19 04:54:04+00
+325,600,delivery,"Rumuola, Awolowo Road",Benin City,Enugu,,2025-07-17 00:03:24+00,2025-07-17 00:03:24+00
+326,407,billing,"Bodija, Marina Road",Ibadan,Edo,686253,2026-08-10 09:41:46+00,2026-08-10 09:41:46+00
+327,569,delivery,"Gwarinpa, Independence Layout",Kano,Oyo,791309,2026-01-11 17:56:34+00,2026-01-11 17:56:34+00
+328,122,billing,"GRA, Herbert Macaulay Way",Abuja,Rivers,633037,2026-08-04 20:16:01+00,2026-08-04 20:16:01+00
+329,411,delivery,"Rumuola, Adeola Odeku Street",Ibadan,Kano,766765,2026-09-03 13:36:51+00,2026-09-03 13:36:51+00
+330,6,delivery,"Yaba, Marina Road",Kano,FCT,,2026-09-17 18:31:54+00,2026-09-17 18:31:54+00
+331,66,billing,"Wuse, Allen Avenue",Lagos,Kano,520107,2025-07-24 08:23:25+00,2025-07-24 08:23:25+00
+332,534,delivery,"Yaba, Marina Road",Ilorin,Lagos,311506,2025-08-11 12:10:24+00,2025-08-11 12:10:24+00
+333,531,billing,"Ikeja, Ahmadu Bello Way",Ibadan,Lagos,477215,2025-08-11 03:32:52+00,2025-08-11 03:32:52+00
+334,245,delivery,"Yaba, Allen Avenue",Enugu,Kano,470282,2026-05-24 18:26:29+00,2026-05-24 18:26:29+00
+335,405,billing,"Rumuola, Adeola Odeku Street",Abuja,FCT,,2025-11-11 22:09:13+00,2025-11-11 22:09:13+00
+336,563,delivery,"Wuse, Airport Road",Port Harcourt,Rivers,576850,2025-08-09 23:20:54+00,2025-08-09 23:20:54+00
+337,414,delivery,"Gwarinpa, Herbert Macaulay Way",Kano,FCT,685767,2026-03-23 13:02:17+00,2026-03-23 13:02:17+00
+338,75,delivery,"Wuse, Allen Avenue",Enugu,Enugu,827913,2026-01-26 19:45:11+00,2026-01-26 19:45:11+00
+339,454,billing,"Surulere, Independence Layout",Ilorin,Kwara,715333,2025-10-20 21:17:09+00,2025-10-20 21:17:09+00
+340,29,delivery,"Gwarinpa, Allen Avenue",Kano,Rivers,,2026-01-10 08:34:30+00,2026-01-10 08:34:30+00
+341,236,delivery,"Bodija, Independence Layout",Lagos,Enugu,360317,2026-09-14 12:05:22+00,2026-09-14 12:05:22+00
+342,295,billing,"Wuse, Allen Avenue",Ibadan,Kwara,429120,2025-03-14 05:49:17+00,2025-03-14 05:49:17+00
+343,363,delivery,"Yaba, Ahmadu Bello Way",Ilorin,Rivers,346270,2025-06-19 18:22:04+00,2025-06-19 18:22:04+00
+344,248,delivery,"Surulere, Ahmadu Bello Way",Port Harcourt,Rivers,976961,2026-11-09 21:05:57+00,2026-11-09 21:05:57+00
+345,365,delivery,"Lekki, Allen Avenue",Ilorin,Lagos,,2025-05-02 03:58:05+00,2025-05-02 03:58:05+00
+346,555,billing,"Wuse, Independence Layout",Ilorin,Enugu,614647,2025-02-02 19:50:30+00,2025-02-02 19:50:30+00
+347,188,delivery,"Bodija, Ahmadu Bello Way",Ibadan,Lagos,651274,2026-08-17 14:52:56+00,2026-08-17 14:52:56+00
+348,434,delivery,"Rumuola, Independence Layout",Kano,Oyo,579405,2026-01-07 12:31:56+00,2026-01-07 12:31:56+00
+349,124,billing,"Wuse, Adeola Odeku Street",Lagos,Rivers,497860,2026-06-27 08:13:19+00,2026-06-27 08:13:19+00
+350,595,delivery,"Wuse, Airport Road",Ibadan,Enugu,,2025-03-20 06:04:32+00,2025-03-20 06:04:32+00
+351,243,billing,"New Haven, Independence Layout",Benin City,Oyo,622999,2025-07-29 06:08:00+00,2025-07-29 06:08:00+00
+352,435,billing,"Wuse, Independence Layout",Kano,Enugu,572624,2025-06-13 12:36:35+00,2025-06-13 12:36:35+00
+353,185,billing,"New Haven, Ahmadu Bello Way",Abuja,Enugu,943147,2026-03-20 19:50:57+00,2026-03-20 19:50:57+00
+354,242,billing,"Bodija, Ahmadu Bello Way",Ibadan,Oyo,595963,2026-03-08 08:17:19+00,2026-03-08 08:17:19+00
+355,10,billing,"GRA, Herbert Macaulay Way",Benin City,Kwara,,2025-05-18 04:11:53+00,2025-05-18 04:11:53+00
+356,308,delivery,"Bodija, Allen Avenue",Ibadan,Lagos,325934,2025-07-14 22:29:42+00,2025-07-14 22:29:42+00
+357,261,delivery,"GRA, Independence Layout",Enugu,Edo,477809,2026-01-06 03:20:19+00,2026-01-06 03:20:19+00
+358,574,delivery,"Wuse, Adeola Odeku Street",Kano,FCT,468146,2026-03-10 00:23:40+00,2026-03-10 00:23:40+00
+359,204,billing,"Gwarinpa, Independence Layout",Benin City,Kwara,912379,2026-03-25 01:20:00+00,2026-03-25 01:20:00+00
+360,458,delivery,"Bodija, Airport Road",Ilorin,Oyo,,2026-11-22 23:57:03+00,2026-11-22 23:57:03+00
+361,172,delivery,"Bodija, Awolowo Road",Abuja,FCT,269869,2026-05-13 13:17:19+00,2026-05-13 13:17:19+00
+362,352,delivery,"Wuse, Airport Road",Enugu,Kano,384425,2025-06-27 06:17:26+00,2025-06-27 06:17:26+00
+363,456,delivery,"New Haven, Marina Road",Kano,Oyo,292819,2026-08-30 14:24:40+00,2026-08-30 14:24:40+00
+364,24,billing,"Gwarinpa, Allen Avenue",Port Harcourt,Oyo,516333,2025-04-08 02:54:46+00,2025-04-08 02:54:46+00
+365,106,delivery,"GRA, Adeola Odeku Street",Lagos,Kano,,2025-03-16 05:15:01+00,2025-03-16 05:15:01+00
+366,537,delivery,"Lekki, Airport Road",Ibadan,FCT,786642,2026-08-18 04:33:57+00,2026-08-18 04:33:57+00
+367,400,billing,"Surulere, Airport Road",Ilorin,Oyo,237655,2025-08-29 07:05:13+00,2025-08-29 07:05:13+00
+368,540,billing,"Ikeja, Adeola Odeku Street",Benin City,Edo,599285,2026-10-14 07:06:15+00,2026-10-14 07:06:15+00
+369,479,delivery,"Rumuola, Marina Road",Ibadan,Oyo,719532,2026-11-08 10:43:13+00,2026-11-08 10:43:13+00
+370,468,billing,"Rumuola, Airport Road",Benin City,Kwara,,2026-05-06 03:34:42+00,2026-05-06 03:34:42+00
+371,553,delivery,"GRA, Airport Road",Benin City,Kano,372428,2025-06-26 09:58:51+00,2025-06-26 09:58:51+00
+372,160,delivery,"Ikeja, Herbert Macaulay Way",Benin City,Enugu,591990,2025-08-24 19:00:33+00,2025-08-24 19:00:33+00
+373,548,billing,"GRA, Airport Road",Lagos,Kano,936727,2025-01-07 11:02:31+00,2025-01-07 11:02:31+00
+374,300,billing,"Ikeja, Independence Layout",Port Harcourt,Kano,687784,2026-04-09 16:57:23+00,2026-04-09 16:57:23+00
+375,448,billing,"Yaba, Awolowo Road",Kano,Rivers,,2025-11-03 14:42:43+00,2025-11-03 14:42:43+00
+376,270,billing,"Surulere, Airport Road",Enugu,Enugu,532962,2025-03-03 12:34:35+00,2025-03-03 12:34:35+00
+377,193,delivery,"Yaba, Herbert Macaulay Way",Enugu,FCT,767831,2026-10-25 22:03:29+00,2026-10-25 22:03:29+00
+378,467,billing,"Gwarinpa, Marina Road",Port Harcourt,Edo,120338,2026-04-25 19:18:39+00,2026-04-25 19:18:39+00
+379,156,delivery,"Yaba, Allen Avenue",Enugu,Enugu,231114,2025-02-08 13:12:31+00,2025-02-08 13:12:31+00
+380,449,delivery,"Surulere, Allen Avenue",Ibadan,Lagos,,2026-07-19 18:15:29+00,2026-07-19 18:15:29+00
+381,506,delivery,"Bodija, Airport Road",Ilorin,Edo,586209,2025-06-18 16:40:45+00,2025-06-18 16:40:45+00
+382,33,delivery,"Yaba, Adeola Odeku Street",Enugu,Kano,174853,2025-09-14 12:16:51+00,2025-09-14 12:16:51+00
+383,557,billing,"Surulere, Airport Road",Kano,Lagos,227886,2026-01-01 04:10:16+00,2026-01-01 04:10:16+00
+384,255,billing,"Surulere, Adeola Odeku Street",Port Harcourt,Kwara,871042,2025-10-26 21:09:09+00,2025-10-26 21:09:09+00
+385,97,billing,"GRA, Awolowo Road",Enugu,Edo,,2026-02-09 18:44:14+00,2026-02-09 18:44:14+00
+386,163,delivery,"Rumuola, Allen Avenue",Enugu,Kwara,769537,2026-05-04 16:28:18+00,2026-05-04 16:28:18+00
+387,306,delivery,"Ikeja, Ahmadu Bello Way",Abuja,Rivers,763654,2025-06-04 08:28:37+00,2025-06-04 08:28:37+00
+388,445,delivery,"Yaba, Airport Road",Abuja,Kano,927478,2025-09-10 01:22:11+00,2025-09-10 01:22:11+00
+389,249,delivery,"New Haven, Marina Road",Ibadan,Edo,908240,2025-01-07 22:27:52+00,2025-01-07 22:27:52+00
+390,92,billing,"GRA, Allen Avenue",Benin City,Lagos,,2025-07-13 04:31:08+00,2025-07-13 04:31:08+00
+391,62,billing,"Rumuola, Allen Avenue",Ibadan,Kwara,343978,2025-10-04 03:19:47+00,2025-10-04 03:19:47+00
+392,325,delivery,"GRA, Ahmadu Bello Way",Lagos,Kano,475566,2026-03-10 16:24:23+00,2026-03-10 16:24:23+00
+393,138,delivery,"GRA, Marina Road",Enugu,Kwara,298995,2025-07-14 17:18:59+00,2025-07-14 17:18:59+00
+394,581,delivery,"Wuse, Marina Road",Enugu,Oyo,172223,2025-05-25 22:58:27+00,2025-05-25 22:58:27+00
+395,544,billing,"Gwarinpa, Airport Road",Benin City,Kwara,,2025-05-01 09:53:03+00,2025-05-01 09:53:03+00
+396,1,billing,"Yaba, Adeola Odeku Street",Benin City,Rivers,436273,2026-08-26 16:09:29+00,2026-08-26 16:09:29+00
+397,65,billing,"Surulere, Marina Road",Ibadan,Enugu,438271,2026-05-27 07:24:14+00,2026-05-27 07:24:14+00
+398,420,delivery,"Lekki, Allen Avenue",Abuja,Lagos,975764,2026-05-13 19:18:54+00,2026-05-13 19:18:54+00
+399,133,delivery,"Surulere, Allen Avenue",Ilorin,Rivers,203551,2025-05-19 18:04:06+00,2025-05-19 18:04:06+00
+400,33,billing,"GRA, Airport Road",Lagos,Edo,,2026-03-20 12:26:18+00,2026-03-20 12:26:18+00
+401,227,delivery,"Ikeja, Ahmadu Bello Way",Ilorin,FCT,590796,2026-04-16 15:47:39+00,2026-04-16 15:47:39+00
+402,63,billing,"Wuse, Adeola Odeku Street",Enugu,Lagos,869970,2025-10-08 08:08:57+00,2025-10-08 08:08:57+00
+403,73,delivery,"Lekki, Ahmadu Bello Way",Abuja,FCT,860398,2026-10-11 03:23:47+00,2026-10-11 03:23:47+00
+404,237,billing,"Surulere, Ahmadu Bello Way",Port Harcourt,Oyo,685550,2026-02-17 22:52:49+00,2026-02-17 22:52:49+00
+405,572,delivery,"New Haven, Independence Layout",Ilorin,Kano,,2025-11-19 11:36:06+00,2025-11-19 11:36:06+00
+406,107,billing,"Rumuola, Awolowo Road",Benin City,Oyo,659836,2025-05-10 13:33:03+00,2025-05-10 13:33:03+00
+407,454,delivery,"Rumuola, Independence Layout",Benin City,Kano,901306,2025-10-01 15:47:48+00,2025-10-01 15:47:48+00
+408,441,delivery,"New Haven, Ahmadu Bello Way",Port Harcourt,Kano,902904,2026-10-04 16:38:41+00,2026-10-04 16:38:41+00
+409,564,delivery,"Wuse, Marina Road",Ilorin,Kano,100206,2026-08-02 07:56:47+00,2026-08-02 07:56:47+00
+410,36,delivery,"Rumuola, Herbert Macaulay Way",Enugu,Lagos,,2025-08-09 23:07:55+00,2025-08-09 23:07:55+00
+411,308,billing,"Wuse, Adeola Odeku Street",Enugu,Oyo,198868,2025-06-22 08:16:04+00,2025-06-22 08:16:04+00
+412,39,delivery,"Yaba, Herbert Macaulay Way",Enugu,Edo,710435,2025-12-24 13:54:54+00,2025-12-24 13:54:54+00
+413,256,delivery,"Gwarinpa, Allen Avenue",Kano,Rivers,869934,2025-06-30 23:19:32+00,2025-06-30 23:19:32+00
+414,80,delivery,"GRA, Herbert Macaulay Way",Ilorin,FCT,724146,2026-07-17 00:31:07+00,2026-07-17 00:31:07+00
+415,308,billing,"Lekki, Adeola Odeku Street",Benin City,Edo,,2025-01-30 00:39:25+00,2025-01-30 00:39:25+00
+416,445,delivery,"Surulere, Adeola Odeku Street",Kano,Lagos,419589,2025-11-20 12:31:38+00,2025-11-20 12:31:38+00
+417,537,delivery,"Rumuola, Herbert Macaulay Way",Benin City,Rivers,260640,2025-02-01 23:41:34+00,2025-02-01 23:41:34+00
+418,52,billing,"GRA, Allen Avenue",Port Harcourt,Kano,403860,2026-06-08 05:28:15+00,2026-06-08 05:28:15+00
+419,404,billing,"Wuse, Allen Avenue",Ilorin,Lagos,674780,2025-04-25 23:09:04+00,2025-04-25 23:09:04+00
+420,409,delivery,"Bodija, Awolowo Road",Ibadan,Oyo,,2025-07-23 22:26:07+00,2025-07-23 22:26:07+00
+421,493,billing,"GRA, Awolowo Road",Port Harcourt,Rivers,354086,2026-03-11 10:02:11+00,2026-03-11 10:02:11+00
+422,74,billing,"Wuse, Allen Avenue",Abuja,Kano,544115,2025-07-26 19:23:30+00,2025-07-26 19:23:30+00
+423,375,billing,"Wuse, Independence Layout",Lagos,Enugu,277478,2025-09-28 12:55:44+00,2025-09-28 12:55:44+00
+424,359,billing,"New Haven, Herbert Macaulay Way",Ilorin,Lagos,957916,2026-04-24 15:11:30+00,2026-04-24 15:11:30+00
+425,240,delivery,"Yaba, Allen Avenue",Abuja,Lagos,,2025-06-05 02:24:07+00,2025-06-05 02:24:07+00
+426,249,billing,"Gwarinpa, Adeola Odeku Street",Benin City,FCT,419940,2026-04-28 08:19:28+00,2026-04-28 08:19:28+00
+427,461,delivery,"Wuse, Ahmadu Bello Way",Port Harcourt,Rivers,672968,2026-01-01 23:37:26+00,2026-01-01 23:37:26+00
+428,536,delivery,"Rumuola, Marina Road",Ibadan,Lagos,494901,2026-08-06 19:38:01+00,2026-08-06 19:38:01+00
+429,597,delivery,"Gwarinpa, Herbert Macaulay Way",Lagos,Enugu,310446,2026-12-05 17:48:54+00,2026-12-05 17:48:54+00
+430,278,billing,"Ikeja, Allen Avenue",Kano,Enugu,,2025-02-11 05:34:50+00,2025-02-11 05:34:50+00
+431,369,delivery,"Ikeja, Airport Road",Kano,Rivers,499195,2026-11-03 07:23:21+00,2026-11-03 07:23:21+00
+432,521,delivery,"Wuse, Marina Road",Abuja,Oyo,308536,2026-07-06 05:33:29+00,2026-07-06 05:33:29+00
+433,513,delivery,"Ikeja, Ahmadu Bello Way",Enugu,Edo,613732,2025-12-22 17:28:57+00,2025-12-22 17:28:57+00
+434,403,billing,"Ikeja, Independence Layout",Benin City,Edo,755603,2026-08-02 04:26:55+00,2026-08-02 04:26:55+00
+435,310,delivery,"Ikeja, Airport Road",Kano,Lagos,,2025-07-03 11:10:33+00,2025-07-03 11:10:33+00
+436,569,billing,"Yaba, Independence Layout",Kano,Oyo,192060,2025-08-06 15:11:30+00,2025-08-06 15:11:30+00
+437,392,billing,"Bodija, Ahmadu Bello Way",Ibadan,Kano,427558,2026-02-09 10:53:02+00,2026-02-09 10:53:02+00
+438,338,billing,"Surulere, Herbert Macaulay Way",Port Harcourt,Oyo,424009,2025-12-15 21:07:13+00,2025-12-15 21:07:13+00
+439,537,billing,"Bodija, Herbert Macaulay Way",Ibadan,Edo,171109,2026-12-08 11:28:40+00,2026-12-08 11:28:40+00
+440,571,delivery,"Yaba, Independence Layout",Ibadan,Lagos,,2026-02-18 23:07:23+00,2026-02-18 23:07:23+00
+441,327,billing,"Bodija, Airport Road",Ilorin,Enugu,259339,2026-11-15 14:50:51+00,2026-11-15 14:50:51+00
+442,193,billing,"Yaba, Adeola Odeku Street",Enugu,Rivers,725330,2025-03-24 22:21:49+00,2025-03-24 22:21:49+00
+443,238,delivery,"Wuse, Allen Avenue",Ilorin,Oyo,626726,2025-06-29 08:31:07+00,2025-06-29 08:31:07+00
+444,481,delivery,"Yaba, Awolowo Road",Ilorin,Kwara,244193,2026-07-08 00:59:54+00,2026-07-08 00:59:54+00
+445,168,billing,"Ikeja, Awolowo Road",Lagos,Enugu,,2025-05-31 02:37:27+00,2025-05-31 02:37:27+00
+446,423,billing,"Surulere, Allen Avenue",Ibadan,Kwara,747034,2025-06-22 20:42:40+00,2025-06-22 20:42:40+00
+447,502,delivery,"GRA, Ahmadu Bello Way",Kano,Kano,913921,2026-06-19 06:41:24+00,2026-06-19 06:41:24+00
+448,43,billing,"Wuse, Awolowo Road",Lagos,FCT,573547,2026-04-18 04:38:08+00,2026-04-18 04:38:08+00
+449,468,delivery,"Surulere, Awolowo Road",Lagos,Kano,641199,2026-10-05 08:35:08+00,2026-10-05 08:35:08+00
+450,51,delivery,"GRA, Awolowo Road",Enugu,Enugu,,2025-05-28 11:04:00+00,2025-05-28 11:04:00+00
+451,473,billing,"Gwarinpa, Adeola Odeku Street",Ibadan,Kwara,970207,2025-05-10 07:32:06+00,2025-05-10 07:32:06+00
+452,463,delivery,"Yaba, Herbert Macaulay Way",Kano,Kano,439174,2025-03-12 05:56:19+00,2025-03-12 05:56:19+00
+453,462,billing,"GRA, Ahmadu Bello Way",Ilorin,FCT,362231,2025-01-20 08:23:43+00,2025-01-20 08:23:43+00
+454,332,billing,"Lekki, Allen Avenue",Abuja,Kwara,764874,2026-06-22 06:32:50+00,2026-06-22 06:32:50+00
+455,372,billing,"Rumuola, Herbert Macaulay Way",Kano,Kano,,2025-03-08 06:13:45+00,2025-03-08 06:13:45+00
+456,45,billing,"Wuse, Herbert Macaulay Way",Ibadan,Oyo,287556,2026-08-20 17:24:37+00,2026-08-20 17:24:37+00
+457,53,delivery,"Gwarinpa, Marina Road",Enugu,Oyo,223265,2025-11-22 21:34:10+00,2025-11-22 21:34:10+00
+458,135,delivery,"New Haven, Airport Road",Lagos,Kwara,621801,2025-06-07 13:25:47+00,2025-06-07 13:25:47+00
+459,511,delivery,"New Haven, Marina Road",Port Harcourt,Rivers,717467,2026-02-27 03:35:45+00,2026-02-27 03:35:45+00
+460,488,billing,"GRA, Allen Avenue",Lagos,Rivers,,2025-12-19 10:17:54+00,2025-12-19 10:17:54+00
+461,561,billing,"Ikeja, Herbert Macaulay Way",Ibadan,Lagos,785011,2025-08-05 00:24:03+00,2025-08-05 00:24:03+00
+462,358,billing,"Ikeja, Airport Road",Benin City,FCT,151414,2025-01-29 12:31:48+00,2025-01-29 12:31:48+00
+463,112,billing,"Yaba, Airport Road",Ibadan,Kwara,885735,2025-11-20 20:38:25+00,2025-11-20 20:38:25+00
+464,593,delivery,"Lekki, Airport Road",Benin City,Edo,497347,2025-10-07 18:24:10+00,2025-10-07 18:24:10+00
+465,70,billing,"Rumuola, Allen Avenue",Enugu,Kwara,,2026-08-13 02:23:00+00,2026-08-13 02:23:00+00
+466,138,delivery,"Wuse, Awolowo Road",Port Harcourt,Rivers,741785,2025-04-05 18:40:40+00,2025-04-05 18:40:40+00
+467,60,delivery,"GRA, Airport Road",Kano,Edo,372274,2025-03-26 21:32:28+00,2025-03-26 21:32:28+00
+468,539,delivery,"Yaba, Marina Road",Ilorin,Kwara,947229,2026-03-23 17:26:12+00,2026-03-23 17:26:12+00
+469,185,billing,"Gwarinpa, Ahmadu Bello Way",Lagos,FCT,125152,2026-11-18 08:41:05+00,2026-11-18 08:41:05+00
+470,477,delivery,"Surulere, Awolowo Road",Kano,Lagos,,2026-05-01 19:25:59+00,2026-05-01 19:25:59+00
+471,342,billing,"Ikeja, Ahmadu Bello Way",Enugu,Enugu,928581,2025-09-29 13:56:57+00,2025-09-29 13:56:57+00
+472,70,delivery,"Rumuola, Independence Layout",Lagos,FCT,819151,2025-08-28 01:17:46+00,2025-08-28 01:17:46+00
+473,342,billing,"New Haven, Adeola Odeku Street",Ibadan,Rivers,446570,2025-09-23 03:26:28+00,2025-09-23 03:26:28+00
+474,347,billing,"GRA, Adeola Odeku Street",Ibadan,Kwara,262935,2026-06-07 07:48:16+00,2026-06-07 07:48:16+00
+475,472,delivery,"GRA, Awolowo Road",Lagos,Enugu,,2026-11-24 21:10:20+00,2026-11-24 21:10:20+00
+476,579,delivery,"Rumuola, Adeola Odeku Street",Port Harcourt,Edo,938374,2026-07-18 02:18:40+00,2026-07-18 02:18:40+00
+477,363,billing,"Gwarinpa, Adeola Odeku Street",Benin City,Kano,756945,2025-02-21 10:18:01+00,2025-02-21 10:18:01+00
+478,548,billing,"New Haven, Awolowo Road",Ibadan,FCT,920348,2026-10-17 07:34:54+00,2026-10-17 07:34:54+00
+479,316,delivery,"Ikeja, Airport Road",Kano,FCT,621200,2026-07-02 19:06:52+00,2026-07-02 19:06:52+00
+480,244,billing,"Gwarinpa, Ahmadu Bello Way",Enugu,Oyo,,2025-10-16 14:49:11+00,2025-10-16 14:49:11+00
+481,115,delivery,"Surulere, Allen Avenue",Ilorin,Lagos,937839,2025-10-18 15:53:09+00,2025-10-18 15:53:09+00
+482,495,billing,"Surulere, Independence Layout",Ilorin,Enugu,913206,2026-12-04 21:35:55+00,2026-12-04 21:35:55+00
+483,336,delivery,"Rumuola, Herbert Macaulay Way",Port Harcourt,Lagos,581683,2025-04-22 07:12:47+00,2025-04-22 07:12:47+00
+484,397,delivery,"Ikeja, Airport Road",Lagos,FCT,449480,2026-07-09 07:54:38+00,2026-07-09 07:54:38+00
+485,479,delivery,"Lekki, Airport Road",Lagos,Enugu,,2026-11-22 15:37:34+00,2026-11-22 15:37:34+00
+486,215,billing,"Surulere, Airport Road",Enugu,Edo,910327,2025-09-07 05:38:37+00,2025-09-07 05:38:37+00
+487,452,delivery,"Gwarinpa, Herbert Macaulay Way",Ibadan,Enugu,220021,2026-06-06 06:39:32+00,2026-06-06 06:39:32+00
+488,16,delivery,"Surulere, Independence Layout",Benin City,Enugu,248434,2026-04-29 20:32:08+00,2026-04-29 20:32:08+00
+489,291,billing,"Yaba, Allen Avenue",Enugu,Edo,666837,2026-03-22 21:40:54+00,2026-03-22 21:40:54+00
+490,455,billing,"Ikeja, Marina Road",Lagos,FCT,,2025-02-09 09:36:16+00,2025-02-09 09:36:16+00
+491,393,delivery,"Bodija, Awolowo Road",Ibadan,Kwara,746254,2025-02-11 18:54:08+00,2025-02-11 18:54:08+00
+492,365,delivery,"Surulere, Allen Avenue",Ilorin,Oyo,197430,2025-08-31 16:18:57+00,2025-08-31 16:18:57+00
+493,480,billing,"Gwarinpa, Marina Road",Ilorin,Rivers,334666,2025-03-17 13:06:49+00,2025-03-17 13:06:49+00
+494,148,delivery,"Wuse, Awolowo Road",Ibadan,Edo,927095,2026-10-31 19:59:52+00,2026-10-31 19:59:52+00
+495,333,billing,"Ikeja, Allen Avenue",Ilorin,FCT,,2025-12-19 01:48:31+00,2025-12-19 01:48:31+00
+496,360,billing,"Yaba, Airport Road",Benin City,Oyo,632624,2026-01-07 18:43:17+00,2026-01-07 18:43:17+00
+497,106,delivery,"Wuse, Allen Avenue",Enugu,Kwara,520287,2025-11-12 02:32:05+00,2025-11-12 02:32:05+00
+498,424,billing,"Rumuola, Herbert Macaulay Way",Ilorin,Kano,169269,2025-07-05 07:21:56+00,2025-07-05 07:21:56+00
+499,349,billing,"Bodija, Independence Layout",Port Harcourt,Oyo,794800,2025-06-11 17:50:25+00,2025-06-11 17:50:25+00
+500,80,billing,"Lekki, Marina Road",Benin City,FCT,,2026-07-29 06:48:02+00,2026-07-29 06:48:02+00
+501,456,delivery,"Bodija, Allen Avenue",Abuja,Kano,443313,2025-05-17 20:07:17+00,2025-05-17 20:07:17+00
+502,507,delivery,"Lekki, Ahmadu Bello Way",Ibadan,Lagos,893854,2026-05-16 23:28:06+00,2026-05-16 23:28:06+00
+503,151,billing,"GRA, Airport Road",Kano,Kwara,305172,2026-05-29 07:43:19+00,2026-05-29 07:43:19+00
+504,211,delivery,"Gwarinpa, Airport Road",Kano,Edo,193625,2026-06-14 08:23:37+00,2026-06-14 08:23:37+00
+505,597,billing,"Yaba, Airport Road",Lagos,Edo,,2025-01-07 07:21:13+00,2025-01-07 07:21:13+00
+506,563,delivery,"Rumuola, Independence Layout",Abuja,Enugu,132700,2025-02-11 06:21:53+00,2025-02-11 06:21:53+00
+507,241,billing,"Wuse, Awolowo Road",Kano,Kano,556330,2025-12-02 07:45:36+00,2025-12-02 07:45:36+00
+508,559,billing,"GRA, Herbert Macaulay Way",Port Harcourt,Kano,477790,2025-06-14 01:21:10+00,2025-06-14 01:21:10+00
+509,428,delivery,"Yaba, Herbert Macaulay Way",Lagos,FCT,779886,2025-04-30 19:45:02+00,2025-04-30 19:45:02+00
+510,17,billing,"Bodija, Herbert Macaulay Way",Abuja,Oyo,,2025-04-22 20:16:40+00,2025-04-22 20:16:40+00
+511,426,billing,"New Haven, Awolowo Road",Ibadan,Kwara,634161,2026-10-31 02:24:34+00,2026-10-31 02:24:34+00
+512,435,billing,"Bodija, Independence Layout",Port Harcourt,Oyo,545406,2026-03-05 18:57:30+00,2026-03-05 18:57:30+00
+513,8,billing,"Surulere, Airport Road",Kano,Edo,135088,2026-03-25 21:33:16+00,2026-03-25 21:33:16+00
+514,39,billing,"Wuse, Allen Avenue",Ilorin,FCT,248990,2026-03-18 07:04:32+00,2026-03-18 07:04:32+00
+515,540,delivery,"GRA, Allen Avenue",Abuja,Rivers,,2026-10-30 11:27:26+00,2026-10-30 11:27:26+00
+516,484,delivery,"Rumuola, Airport Road",Lagos,Edo,661024,2026-05-05 20:24:27+00,2026-05-05 20:24:27+00
+517,12,billing,"Rumuola, Marina Road",Benin City,Kano,470058,2025-12-31 04:20:53+00,2025-12-31 04:20:53+00
+518,302,billing,"Ikeja, Airport Road",Enugu,Lagos,759869,2025-08-13 15:14:10+00,2025-08-13 15:14:10+00
+519,485,billing,"New Haven, Adeola Odeku Street",Enugu,Lagos,400749,2026-03-26 01:19:51+00,2026-03-26 01:19:51+00
+520,497,billing,"Rumuola, Allen Avenue",Enugu,Enugu,,2025-03-06 02:06:03+00,2025-03-06 02:06:03+00
+521,136,delivery,"Gwarinpa, Airport Road",Lagos,FCT,733153,2026-04-24 07:18:08+00,2026-04-24 07:18:08+00
+522,179,billing,"GRA, Independence Layout",Ibadan,Enugu,920540,2026-12-08 22:04:50+00,2026-12-08 22:04:50+00
+523,242,billing,"Rumuola, Adeola Odeku Street",Benin City,FCT,252118,2026-01-12 15:32:10+00,2026-01-12 15:32:10+00
+524,158,billing,"Bodija, Awolowo Road",Port Harcourt,Kwara,861266,2026-10-13 14:15:38+00,2026-10-13 14:15:38+00
+525,172,delivery,"Ikeja, Airport Road",Abuja,Lagos,,2025-06-13 18:39:16+00,2025-06-13 18:39:16+00
+526,172,billing,"GRA, Airport Road",Ilorin,Rivers,498250,2025-12-27 09:51:54+00,2025-12-27 09:51:54+00
+527,400,delivery,"Yaba, Awolowo Road",Lagos,Enugu,936040,2026-01-04 14:59:27+00,2026-01-04 14:59:27+00
+528,460,delivery,"Rumuola, Adeola Odeku Street",Abuja,Edo,552761,2025-10-24 17:04:20+00,2025-10-24 17:04:20+00
+529,280,delivery,"Gwarinpa, Allen Avenue",Enugu,Kano,583508,2025-09-18 04:14:42+00,2025-09-18 04:14:42+00
+530,248,billing,"Rumuola, Independence Layout",Ibadan,Edo,,2026-07-25 08:35:41+00,2026-07-25 08:35:41+00
+531,561,delivery,"Lekki, Adeola Odeku Street",Kano,FCT,650780,2025-01-09 05:11:16+00,2025-01-09 05:11:16+00
+532,107,billing,"Wuse, Ahmadu Bello Way",Enugu,Enugu,302459,2026-06-17 10:38:16+00,2026-06-17 10:38:16+00
+533,35,delivery,"Ikeja, Ahmadu Bello Way",Abuja,FCT,190583,2025-01-19 09:48:31+00,2025-01-19 09:48:31+00
+534,134,billing,"Lekki, Herbert Macaulay Way",Enugu,Enugu,589639,2025-10-20 00:22:23+00,2025-10-20 00:22:23+00
+535,78,billing,"Gwarinpa, Awolowo Road",Benin City,Enugu,,2026-05-12 03:43:54+00,2026-05-12 03:43:54+00
+536,166,delivery,"Gwarinpa, Adeola Odeku Street",Kano,Kano,448814,2026-08-30 09:53:10+00,2026-08-30 09:53:10+00
+537,62,delivery,"Yaba, Marina Road",Abuja,Kwara,310417,2025-07-20 13:54:59+00,2025-07-20 13:54:59+00
+538,403,billing,"Lekki, Herbert Macaulay Way",Kano,Rivers,743791,2025-05-19 14:24:11+00,2025-05-19 14:24:11+00
+539,109,delivery,"Lekki, Adeola Odeku Street",Abuja,FCT,699099,2025-12-09 23:40:46+00,2025-12-09 23:40:46+00
+540,257,billing,"Ikeja, Marina Road",Ibadan,Lagos,,2026-08-27 16:45:03+00,2026-08-27 16:45:03+00
+541,39,billing,"Gwarinpa, Herbert Macaulay Way",Benin City,Kano,702554,2026-06-01 05:09:02+00,2026-06-01 05:09:02+00
+542,4,billing,"GRA, Awolowo Road",Kano,FCT,666367,2026-02-05 07:26:07+00,2026-02-05 07:26:07+00
+543,232,billing,"GRA, Allen Avenue",Benin City,Edo,814957,2025-01-03 13:39:13+00,2025-01-03 13:39:13+00
+544,311,delivery,"Lekki, Independence Layout",Benin City,FCT,581967,2025-11-08 04:00:04+00,2025-11-08 04:00:04+00
+545,297,billing,"Yaba, Adeola Odeku Street",Kano,Rivers,,2026-05-19 03:43:43+00,2026-05-19 03:43:43+00
+546,307,billing,"Lekki, Independence Layout",Ilorin,FCT,763530,2026-06-25 12:11:09+00,2026-06-25 12:11:09+00
+547,449,billing,"Yaba, Adeola Odeku Street",Port Harcourt,Lagos,854702,2026-07-26 03:26:10+00,2026-07-26 03:26:10+00
+548,245,billing,"Lekki, Airport Road",Ilorin,Kwara,117216,2026-01-15 23:57:20+00,2026-01-15 23:57:20+00
+549,38,delivery,"Wuse, Adeola Odeku Street",Kano,FCT,321961,2025-09-21 12:43:58+00,2025-09-21 12:43:58+00
+550,536,billing,"New Haven, Ahmadu Bello Way",Abuja,Lagos,,2025-12-23 00:38:34+00,2025-12-23 00:38:34+00
+551,145,delivery,"GRA, Adeola Odeku Street",Port Harcourt,Oyo,115064,2026-01-15 17:39:28+00,2026-01-15 17:39:28+00
+552,177,delivery,"Gwarinpa, Allen Avenue",Ilorin,Oyo,975931,2026-05-07 09:39:51+00,2026-05-07 09:39:51+00
+553,66,delivery,"Lekki, Marina Road",Port Harcourt,FCT,943531,2026-09-28 04:54:00+00,2026-09-28 04:54:00+00
+554,208,delivery,"Bodija, Independence Layout",Abuja,Oyo,437212,2025-11-28 01:09:27+00,2025-11-28 01:09:27+00
+555,219,delivery,"New Haven, Herbert Macaulay Way",Benin City,FCT,,2026-08-17 14:14:25+00,2026-08-17 14:14:25+00
+556,124,billing,"Bodija, Herbert Macaulay Way",Benin City,Oyo,559970,2025-08-01 17:44:32+00,2025-08-01 17:44:32+00
+557,250,delivery,"Yaba, Allen Avenue",Kano,Oyo,116390,2026-03-29 01:00:06+00,2026-03-29 01:00:06+00
+558,499,delivery,"Ikeja, Herbert Macaulay Way",Abuja,Enugu,536441,2025-03-04 16:46:42+00,2025-03-04 16:46:42+00
+559,488,billing,"Surulere, Herbert Macaulay Way",Enugu,Kwara,532047,2026-06-22 18:29:41+00,2026-06-22 18:29:41+00
+560,245,delivery,"New Haven, Herbert Macaulay Way",Ilorin,FCT,,2025-05-16 13:49:40+00,2025-05-16 13:49:40+00
+561,309,billing,"Ikeja, Ahmadu Bello Way",Port Harcourt,FCT,655954,2025-09-28 04:27:37+00,2025-09-28 04:27:37+00
+562,98,delivery,"Rumuola, Ahmadu Bello Way",Ilorin,Rivers,389855,2026-04-26 17:31:21+00,2026-04-26 17:31:21+00
+563,55,delivery,"Yaba, Marina Road",Ilorin,Oyo,267521,2025-05-31 11:11:01+00,2025-05-31 11:11:01+00
+564,45,delivery,"Gwarinpa, Ahmadu Bello Way",Kano,Enugu,450534,2025-02-11 23:08:51+00,2025-02-11 23:08:51+00
+565,465,delivery,"Ikeja, Herbert Macaulay Way",Ibadan,Lagos,,2025-02-03 15:29:47+00,2025-02-03 15:29:47+00
+566,497,delivery,"Lekki, Ahmadu Bello Way",Ilorin,Edo,539423,2026-02-04 22:30:03+00,2026-02-04 22:30:03+00
+567,204,delivery,"Surulere, Allen Avenue",Benin City,Rivers,202828,2026-08-04 06:42:23+00,2026-08-04 06:42:23+00
+568,243,billing,"Surulere, Awolowo Road",Port Harcourt,FCT,593870,2026-07-28 00:37:01+00,2026-07-28 00:37:01+00
+569,600,delivery,"Bodija, Herbert Macaulay Way",Port Harcourt,Kwara,286711,2026-01-12 06:00:51+00,2026-01-12 06:00:51+00
+570,397,billing,"GRA, Ahmadu Bello Way",Benin City,Enugu,,2025-10-18 02:15:59+00,2025-10-18 02:15:59+00
+571,208,billing,"Ikeja, Adeola Odeku Street",Enugu,Oyo,216507,2025-09-18 21:28:06+00,2025-09-18 21:28:06+00
+572,477,billing,"Yaba, Independence Layout",Port Harcourt,Enugu,732959,2025-12-23 04:31:50+00,2025-12-23 04:31:50+00
+573,161,billing,"New Haven, Ahmadu Bello Way",Abuja,Kano,647115,2026-09-06 06:13:19+00,2026-09-06 06:13:19+00
+574,501,billing,"New Haven, Marina Road",Ilorin,Enugu,115209,2026-11-01 16:33:18+00,2026-11-01 16:33:18+00
+575,439,billing,"Surulere, Independence Layout",Kano,Rivers,,2026-07-26 19:22:06+00,2026-07-26 19:22:06+00
+576,153,delivery,"Bodija, Adeola Odeku Street",Lagos,Kwara,869106,2026-03-22 14:33:27+00,2026-03-22 14:33:27+00
+577,517,billing,"Rumuola, Awolowo Road",Ilorin,FCT,574420,2025-01-27 02:43:57+00,2025-01-27 02:43:57+00
+578,508,delivery,"Rumuola, Adeola Odeku Street",Kano,Rivers,239159,2025-07-06 19:27:33+00,2025-07-06 19:27:33+00
+579,368,billing,"Lekki, Adeola Odeku Street",Ilorin,Enugu,269663,2025-08-18 17:55:59+00,2025-08-18 17:55:59+00
+580,471,delivery,"GRA, Marina Road",Ibadan,Kano,,2026-10-29 08:49:38+00,2026-10-29 08:49:38+00
+581,190,delivery,"GRA, Adeola Odeku Street",Abuja,Kano,824305,2026-09-06 12:02:00+00,2026-09-06 12:02:00+00
+582,341,delivery,"Gwarinpa, Awolowo Road",Enugu,Rivers,925955,2026-02-17 09:04:20+00,2026-02-17 09:04:20+00
+583,83,delivery,"Ikeja, Independence Layout",Lagos,FCT,501558,2026-04-27 22:07:24+00,2026-04-27 22:07:24+00
+584,375,delivery,"Wuse, Independence Layout",Ibadan,FCT,687998,2025-12-28 10:48:22+00,2025-12-28 10:48:22+00
+585,210,delivery,"Surulere, Allen Avenue",Ilorin,Rivers,,2025-04-18 12:04:16+00,2025-04-18 12:04:16+00
+586,231,delivery,"Gwarinpa, Awolowo Road",Enugu,Lagos,166448,2025-09-06 21:52:42+00,2025-09-06 21:52:42+00
+587,382,billing,"GRA, Allen Avenue",Ilorin,Enugu,573934,2025-09-26 03:29:23+00,2025-09-26 03:29:23+00
+588,377,delivery,"Surulere, Marina Road",Abuja,FCT,509661,2026-09-14 07:17:19+00,2026-09-14 07:17:19+00
+589,184,delivery,"Lekki, Herbert Macaulay Way",Enugu,FCT,830944,2025-08-12 23:39:23+00,2025-08-12 23:39:23+00
+590,152,billing,"Surulere, Adeola Odeku Street",Enugu,Kano,,2026-01-21 12:14:17+00,2026-01-21 12:14:17+00
+591,555,billing,"Wuse, Awolowo Road",Ilorin,Lagos,405678,2025-04-13 13:10:06+00,2025-04-13 13:10:06+00
+592,194,delivery,"Surulere, Independence Layout",Kano,Edo,787615,2025-02-18 21:27:50+00,2025-02-18 21:27:50+00
+593,335,billing,"GRA, Airport Road",Ibadan,Enugu,280080,2026-01-13 14:27:46+00,2026-01-13 14:27:46+00
+594,267,billing,"Wuse, Airport Road",Lagos,Oyo,470275,2025-06-26 03:31:18+00,2025-06-26 03:31:18+00
+595,292,billing,"New Haven, Herbert Macaulay Way",Enugu,Oyo,,2025-12-21 03:05:11+00,2025-12-21 03:05:11+00
+596,180,billing,"Yaba, Ahmadu Bello Way",Abuja,Lagos,432007,2026-10-14 22:16:35+00,2026-10-14 22:16:35+00
+597,589,billing,"Gwarinpa, Independence Layout",Ibadan,Rivers,689811,2025-04-09 05:38:13+00,2025-04-09 05:38:13+00
+598,36,delivery,"Wuse, Herbert Macaulay Way",Benin City,Kwara,666092,2026-06-01 22:48:44+00,2026-06-01 22:48:44+00
+599,167,delivery,"Lekki, Adeola Odeku Street",Kano,Kwara,905850,2026-02-19 11:49:32+00,2026-02-19 11:49:32+00
+600,149,delivery,"Yaba, Adeola Odeku Street",Benin City,Enugu,,2025-12-22 18:29:53+00,2025-12-22 18:29:53+00
+601,486,delivery,"New Haven, Herbert Macaulay Way",Ilorin,Edo,822623,2026-11-27 22:13:49+00,2026-11-27 22:13:49+00
+602,116,billing,"Ikeja, Herbert Macaulay Way",Abuja,Enugu,126001,2026-07-23 06:46:04+00,2026-07-23 06:46:04+00
+603,412,billing,"GRA, Independence Layout",Abuja,Edo,157707,2026-04-25 15:26:39+00,2026-04-25 15:26:39+00
+604,200,billing,"Gwarinpa, Ahmadu Bello Way",Lagos,FCT,664567,2026-03-30 03:57:01+00,2026-03-30 03:57:01+00
+605,457,delivery,"Rumuola, Awolowo Road",Port Harcourt,Kwara,,2026-06-10 21:22:34+00,2026-06-10 21:22:34+00
+606,326,delivery,"Wuse, Awolowo Road",Ibadan,Kano,487586,2026-04-14 11:56:19+00,2026-04-14 11:56:19+00
+607,396,delivery,"Gwarinpa, Independence Layout",Benin City,Enugu,567221,2025-10-17 14:04:35+00,2025-10-17 14:04:35+00
+608,575,billing,"GRA, Awolowo Road",Ilorin,Enugu,271747,2025-03-10 00:57:24+00,2025-03-10 00:57:24+00
+609,435,billing,"Yaba, Allen Avenue",Ibadan,Rivers,417961,2026-07-20 22:11:28+00,2026-07-20 22:11:28+00
+610,487,delivery,"Lekki, Awolowo Road",Abuja,Lagos,,2026-11-05 19:51:12+00,2026-11-05 19:51:12+00
+611,420,delivery,"Bodija, Herbert Macaulay Way",Ilorin,Oyo,308937,2026-05-12 04:12:24+00,2026-05-12 04:12:24+00
+612,191,billing,"Gwarinpa, Marina Road",Lagos,Enugu,975127,2026-10-09 10:53:35+00,2026-10-09 10:53:35+00
+613,600,billing,"Rumuola, Marina Road",Port Harcourt,Lagos,929654,2025-08-25 01:22:28+00,2025-08-25 01:22:28+00
+614,3,delivery,"Gwarinpa, Marina Road",Abuja,Enugu,537421,2025-04-30 15:12:53+00,2025-04-30 15:12:53+00
+615,184,billing,"Ikeja, Allen Avenue",Enugu,Kwara,,2026-01-18 01:25:44+00,2026-01-18 01:25:44+00
+616,69,delivery,"New Haven, Marina Road",Kano,Enugu,758502,2026-04-11 04:08:36+00,2026-04-11 04:08:36+00
+617,488,delivery,"Wuse, Adeola Odeku Street",Enugu,Oyo,709909,2026-06-24 05:39:59+00,2026-06-24 05:39:59+00
+618,60,delivery,"GRA, Herbert Macaulay Way",Benin City,Oyo,155458,2025-04-24 12:11:36+00,2025-04-24 12:11:36+00
+619,280,billing,"Wuse, Adeola Odeku Street",Enugu,Enugu,655339,2025-10-08 12:34:28+00,2025-10-08 12:34:28+00
+620,79,billing,"Yaba, Allen Avenue",Ibadan,Edo,,2026-02-04 03:09:56+00,2026-02-04 03:09:56+00
+621,324,delivery,"Gwarinpa, Independence Layout",Abuja,Edo,963309,2026-10-05 05:04:44+00,2026-10-05 05:04:44+00
+622,148,billing,"Rumuola, Airport Road",Benin City,Kwara,532008,2025-01-11 00:25:47+00,2025-01-11 00:25:47+00
+623,349,billing,"Lekki, Ahmadu Bello Way",Ibadan,Rivers,971969,2026-12-09 10:19:06+00,2026-12-09 10:19:06+00
+624,193,delivery,"Bodija, Marina Road",Abuja,FCT,958621,2026-09-10 13:51:49+00,2026-09-10 13:51:49+00
+625,135,billing,"Wuse, Airport Road",Benin City,Oyo,,2025-01-14 11:58:31+00,2025-01-14 11:58:31+00
+626,453,delivery,"Yaba, Airport Road",Lagos,FCT,333160,2026-11-23 01:42:06+00,2026-11-23 01:42:06+00
+627,132,billing,"Surulere, Airport Road",Ibadan,Rivers,236544,2026-10-28 12:11:35+00,2026-10-28 12:11:35+00
+628,81,delivery,"Lekki, Adeola Odeku Street",Ilorin,Kano,144583,2025-11-26 22:56:25+00,2025-11-26 22:56:25+00
+629,202,delivery,"Rumuola, Adeola Odeku Street",Ilorin,FCT,365303,2025-03-25 17:51:42+00,2025-03-25 17:51:42+00
+630,45,delivery,"Ikeja, Allen Avenue",Abuja,Rivers,,2025-02-21 10:56:25+00,2025-02-21 10:56:25+00
+631,205,delivery,"Ikeja, Allen Avenue",Ibadan,Enugu,707914,2025-05-24 12:34:58+00,2025-05-24 12:34:58+00
+632,357,billing,"Rumuola, Ahmadu Bello Way",Abuja,FCT,959399,2025-10-01 13:32:41+00,2025-10-01 13:32:41+00
+633,593,delivery,"Rumuola, Ahmadu Bello Way",Port Harcourt,Enugu,280118,2026-08-16 19:54:00+00,2026-08-16 19:54:00+00
+634,551,delivery,"Surulere, Marina Road",Benin City,Oyo,561024,2025-01-04 08:41:49+00,2025-01-04 08:41:49+00
+635,110,delivery,"Bodija, Awolowo Road",Port Harcourt,Rivers,,2025-05-21 11:15:39+00,2025-05-21 11:15:39+00
+636,418,delivery,"Lekki, Marina Road",Abuja,Oyo,619901,2025-03-29 15:35:31+00,2025-03-29 15:35:31+00
+637,370,delivery,"Rumuola, Adeola Odeku Street",Abuja,Edo,617696,2026-07-02 09:08:11+00,2026-07-02 09:08:11+00
+638,119,delivery,"GRA, Airport Road",Ilorin,Rivers,680823,2025-10-26 20:50:23+00,2025-10-26 20:50:23+00
+639,418,billing,"Surulere, Allen Avenue",Ilorin,Edo,288007,2025-08-14 16:58:39+00,2025-08-14 16:58:39+00
+640,14,billing,"Lekki, Awolowo Road",Ilorin,FCT,,2026-06-08 15:13:58+00,2026-06-08 15:13:58+00
+641,123,billing,"Bodija, Allen Avenue",Ibadan,FCT,481378,2025-04-22 08:33:54+00,2025-04-22 08:33:54+00
+642,204,billing,"New Haven, Awolowo Road",Abuja,Rivers,978822,2025-09-21 00:33:05+00,2025-09-21 00:33:05+00
+643,435,billing,"Gwarinpa, Airport Road",Kano,Edo,598941,2026-07-18 06:43:01+00,2026-07-18 06:43:01+00
+644,415,delivery,"Yaba, Marina Road",Abuja,FCT,362868,2026-01-12 08:20:49+00,2026-01-12 08:20:49+00
+645,502,billing,"Yaba, Adeola Odeku Street",Abuja,Lagos,,2026-01-22 05:51:18+00,2026-01-22 05:51:18+00
+646,70,delivery,"Yaba, Awolowo Road",Benin City,Oyo,417460,2026-01-22 21:54:27+00,2026-01-22 21:54:27+00
+647,99,delivery,"Rumuola, Marina Road",Ilorin,Rivers,407824,2026-08-14 10:37:22+00,2026-08-14 10:37:22+00
+648,510,delivery,"Rumuola, Independence Layout",Lagos,Lagos,551314,2026-01-16 18:55:44+00,2026-01-16 18:55:44+00
+649,122,billing,"Wuse, Awolowo Road",Ilorin,Kwara,137729,2025-10-25 23:22:45+00,2025-10-25 23:22:45+00
+650,34,delivery,"Yaba, Marina Road",Kano,Oyo,,2025-05-18 09:04:49+00,2025-05-18 09:04:49+00
+651,320,billing,"GRA, Allen Avenue",Ilorin,Kwara,599029,2026-07-10 22:02:50+00,2026-07-10 22:02:50+00
+652,576,billing,"Rumuola, Adeola Odeku Street",Kano,Enugu,618722,2026-10-26 14:15:56+00,2026-10-26 14:15:56+00
+653,387,delivery,"Gwarinpa, Independence Layout",Lagos,Lagos,719146,2026-04-25 04:35:20+00,2026-04-25 04:35:20+00
+654,47,delivery,"Wuse, Adeola Odeku Street",Benin City,Kano,202079,2025-04-10 13:47:06+00,2025-04-10 13:47:06+00
+655,439,delivery,"Bodija, Independence Layout",Lagos,Rivers,,2025-09-26 01:55:56+00,2025-09-26 01:55:56+00
+656,254,delivery,"New Haven, Allen Avenue",Abuja,Enugu,220032,2025-07-02 05:40:21+00,2025-07-02 05:40:21+00
+657,346,delivery,"Rumuola, Independence Layout",Lagos,Kwara,789720,2025-05-12 20:54:52+00,2025-05-12 20:54:52+00
+658,433,billing,"Gwarinpa, Adeola Odeku Street",Ilorin,Lagos,431890,2026-03-18 05:12:30+00,2026-03-18 05:12:30+00
+659,387,billing,"Wuse, Allen Avenue",Ilorin,FCT,824424,2026-03-20 00:09:38+00,2026-03-20 00:09:38+00
+660,211,billing,"Rumuola, Independence Layout",Ibadan,Enugu,,2025-09-18 22:53:14+00,2025-09-18 22:53:14+00
+661,373,billing,"GRA, Allen Avenue",Port Harcourt,Enugu,378036,2025-12-05 15:27:49+00,2025-12-05 15:27:49+00
+662,49,billing,"Surulere, Allen Avenue",Abuja,Edo,386644,2025-08-19 22:27:05+00,2025-08-19 22:27:05+00
+663,69,billing,"Bodija, Ahmadu Bello Way",Benin City,FCT,783186,2026-03-16 22:59:19+00,2026-03-16 22:59:19+00
+664,310,delivery,"Bodija, Independence Layout",Port Harcourt,Kano,521844,2026-01-27 23:09:45+00,2026-01-27 23:09:45+00
+665,258,billing,"Rumuola, Herbert Macaulay Way",Lagos,Oyo,,2026-05-01 10:10:15+00,2026-05-01 10:10:15+00
+666,591,billing,"GRA, Airport Road",Kano,Lagos,647640,2026-01-23 17:49:48+00,2026-01-23 17:49:48+00
+667,206,billing,"Yaba, Ahmadu Bello Way",Ibadan,Enugu,556539,2025-10-10 22:34:19+00,2025-10-10 22:34:19+00
+668,421,delivery,"Surulere, Awolowo Road",Enugu,Enugu,777425,2025-09-05 12:07:32+00,2025-09-05 12:07:32+00
+669,165,billing,"Bodija, Ahmadu Bello Way",Abuja,Oyo,301239,2025-07-19 04:30:42+00,2025-07-19 04:30:42+00
+670,29,delivery,"GRA, Marina Road",Kano,Kano,,2025-07-10 18:03:58+00,2025-07-10 18:03:58+00
+671,38,billing,"Gwarinpa, Herbert Macaulay Way",Lagos,Enugu,928029,2025-06-06 21:22:33+00,2025-06-06 21:22:33+00
+672,285,billing,"Ikeja, Marina Road",Lagos,Lagos,188007,2026-05-27 14:30:43+00,2026-05-27 14:30:43+00
+673,322,delivery,"Lekki, Awolowo Road",Benin City,FCT,516175,2026-04-13 06:37:55+00,2026-04-13 06:37:55+00
+674,144,delivery,"New Haven, Allen Avenue",Enugu,Kwara,194633,2025-07-03 08:07:33+00,2025-07-03 08:07:33+00
+675,244,delivery,"Wuse, Independence Layout",Kano,Rivers,,2026-04-11 21:28:47+00,2026-04-11 21:28:47+00
+676,434,billing,"Lekki, Herbert Macaulay Way",Port Harcourt,Enugu,560824,2025-06-19 07:58:15+00,2025-06-19 07:58:15+00
+677,419,delivery,"GRA, Independence Layout",Abuja,Edo,672256,2025-07-17 12:36:21+00,2025-07-17 12:36:21+00
+678,434,billing,"Gwarinpa, Herbert Macaulay Way",Benin City,Kwara,850436,2026-01-04 19:55:20+00,2026-01-04 19:55:20+00
+679,377,delivery,"Ikeja, Adeola Odeku Street",Lagos,Rivers,365272,2026-09-30 23:21:36+00,2026-09-30 23:21:36+00
+680,566,delivery,"Wuse, Allen Avenue",Port Harcourt,Kwara,,2025-10-26 19:08:43+00,2025-10-26 19:08:43+00
+681,398,billing,"Gwarinpa, Airport Road",Abuja,Rivers,411871,2025-01-07 02:38:05+00,2025-01-07 02:38:05+00
+682,216,billing,"GRA, Independence Layout",Kano,Lagos,387349,2026-10-30 12:41:20+00,2026-10-30 12:41:20+00
+683,83,billing,"GRA, Awolowo Road",Benin City,Kano,960086,2026-10-02 09:31:07+00,2026-10-02 09:31:07+00
+684,103,billing,"Gwarinpa, Allen Avenue",Benin City,Kano,731365,2026-10-03 07:56:45+00,2026-10-03 07:56:45+00
+685,561,delivery,"GRA, Adeola Odeku Street",Lagos,Oyo,,2026-07-28 01:19:08+00,2026-07-28 01:19:08+00
+686,455,billing,"Ikeja, Awolowo Road",Port Harcourt,Enugu,428962,2026-09-07 09:40:07+00,2026-09-07 09:40:07+00
+687,590,delivery,"Yaba, Ahmadu Bello Way",Ibadan,Kano,931146,2025-03-05 20:54:59+00,2025-03-05 20:54:59+00
+688,328,billing,"Yaba, Airport Road",Ibadan,Edo,938367,2025-12-17 16:22:54+00,2025-12-17 16:22:54+00
+689,289,delivery,"Bodija, Independence Layout",Ibadan,Kano,495649,2025-06-04 07:21:36+00,2025-06-04 07:21:36+00
+690,585,delivery,"Ikeja, Ahmadu Bello Way",Abuja,Kwara,,2025-06-24 08:44:36+00,2025-06-24 08:44:36+00
+691,204,billing,"Ikeja, Awolowo Road",Kano,Enugu,256502,2025-07-23 07:59:30+00,2025-07-23 07:59:30+00
+692,92,billing,"New Haven, Allen Avenue",Lagos,Kano,910927,2025-10-13 18:31:43+00,2025-10-13 18:31:43+00
+693,465,billing,"Lekki, Ahmadu Bello Way",Port Harcourt,Rivers,952925,2026-10-05 13:11:47+00,2026-10-05 13:11:47+00
+694,273,billing,"Bodija, Herbert Macaulay Way",Kano,Rivers,729233,2025-08-12 16:00:00+00,2025-08-12 16:00:00+00
+695,221,delivery,"Surulere, Awolowo Road",Ibadan,Kano,,2026-10-03 02:07:49+00,2026-10-03 02:07:49+00
+696,150,delivery,"Gwarinpa, Ahmadu Bello Way",Ilorin,Rivers,487594,2025-01-23 08:22:11+00,2025-01-23 08:22:11+00
+697,597,billing,"Lekki, Adeola Odeku Street",Ilorin,Oyo,438948,2026-06-16 11:39:46+00,2026-06-16 11:39:46+00
+698,408,billing,"Bodija, Awolowo Road",Enugu,FCT,199908,2026-06-18 11:51:27+00,2026-06-18 11:51:27+00
+699,571,delivery,"Wuse, Ahmadu Bello Way",Ilorin,Edo,735830,2025-02-15 15:13:21+00,2025-02-15 15:13:21+00
+700,47,delivery,"Rumuola, Awolowo Road",Enugu,Kano,,2025-01-05 03:56:09+00,2025-01-05 03:56:09+00
+701,380,delivery,"New Haven, Herbert Macaulay Way",Enugu,Oyo,628217,2025-04-13 17:05:58+00,2025-04-13 17:05:58+00
+702,505,billing,"Yaba, Allen Avenue",Benin City,Kano,248684,2025-09-21 10:42:45+00,2025-09-21 10:42:45+00
+703,267,delivery,"Ikeja, Herbert Macaulay Way",Ilorin,Enugu,884150,2025-04-01 18:05:37+00,2025-04-01 18:05:37+00
+704,370,delivery,"Gwarinpa, Airport Road",Benin City,Kano,272999,2025-12-01 01:23:04+00,2025-12-01 01:23:04+00
+705,324,billing,"Yaba, Marina Road",Lagos,Rivers,,2026-07-27 08:14:17+00,2026-07-27 08:14:17+00
+706,153,billing,"Yaba, Adeola Odeku Street",Ilorin,Enugu,271500,2025-02-12 09:12:20+00,2025-02-12 09:12:20+00
+707,479,delivery,"GRA, Adeola Odeku Street",Ilorin,Edo,843471,2025-12-05 23:38:32+00,2025-12-05 23:38:32+00
+708,575,billing,"GRA, Allen Avenue",Ibadan,FCT,466587,2026-01-12 20:46:28+00,2026-01-12 20:46:28+00
+709,96,delivery,"Yaba, Herbert Macaulay Way",Enugu,Rivers,711894,2025-06-08 05:52:17+00,2025-06-08 05:52:17+00
+710,5,billing,"Bodija, Allen Avenue",Port Harcourt,Kwara,,2026-02-13 13:38:16+00,2026-02-13 13:38:16+00
+711,97,delivery,"Ikeja, Airport Road",Abuja,Kano,491705,2026-11-21 05:43:58+00,2026-11-21 05:43:58+00
+712,109,delivery,"Yaba, Adeola Odeku Street",Abuja,Kwara,971052,2026-10-13 02:23:09+00,2026-10-13 02:23:09+00
+713,492,delivery,"New Haven, Adeola Odeku Street",Benin City,Lagos,788048,2025-12-19 16:12:29+00,2025-12-19 16:12:29+00
+714,464,billing,"Surulere, Adeola Odeku Street",Enugu,Edo,936918,2025-09-10 08:51:47+00,2025-09-10 08:51:47+00
+715,57,delivery,"Rumuola, Awolowo Road",Abuja,Kano,,2026-08-01 17:26:12+00,2026-08-01 17:26:12+00
+716,262,billing,"Bodija, Allen Avenue",Lagos,Rivers,270856,2025-05-19 06:21:42+00,2025-05-19 06:21:42+00
+717,398,billing,"Gwarinpa, Herbert Macaulay Way",Abuja,Enugu,614689,2026-08-29 10:47:39+00,2026-08-29 10:47:39+00
+718,443,delivery,"New Haven, Herbert Macaulay Way",Benin City,FCT,972471,2026-07-26 13:58:13+00,2026-07-26 13:58:13+00
+719,377,billing,"GRA, Marina Road",Kano,Kwara,381522,2026-02-03 04:32:55+00,2026-02-03 04:32:55+00
+720,577,billing,"Lekki, Awolowo Road",Benin City,Oyo,,2026-04-12 07:09:45+00,2026-04-12 07:09:45+00
+721,445,billing,"Lekki, Adeola Odeku Street",Benin City,Kwara,809299,2026-05-05 20:50:38+00,2026-05-05 20:50:38+00
+722,230,billing,"GRA, Allen Avenue",Enugu,Kwara,558601,2026-05-19 00:20:12+00,2026-05-19 00:20:12+00
+723,82,billing,"Gwarinpa, Herbert Macaulay Way",Ibadan,Enugu,360733,2026-12-06 15:34:38+00,2026-12-06 15:34:38+00
+724,536,delivery,"New Haven, Adeola Odeku Street",Abuja,Lagos,638355,2025-11-29 05:29:55+00,2025-11-29 05:29:55+00
+725,111,billing,"Bodija, Allen Avenue",Ilorin,Enugu,,2026-02-01 15:14:07+00,2026-02-01 15:14:07+00
+726,364,delivery,"Rumuola, Adeola Odeku Street",Abuja,Kwara,288275,2025-07-17 22:56:18+00,2025-07-17 22:56:18+00
+727,187,billing,"Ikeja, Allen Avenue",Kano,Enugu,429197,2026-10-17 16:58:40+00,2026-10-17 16:58:40+00
+728,466,billing,"New Haven, Airport Road",Benin City,Oyo,321322,2026-08-12 06:06:24+00,2026-08-12 06:06:24+00
+729,190,delivery,"Lekki, Awolowo Road",Lagos,Lagos,514119,2025-03-02 18:08:10+00,2025-03-02 18:08:10+00
+730,120,billing,"GRA, Marina Road",Kano,Kwara,,2025-01-11 08:00:56+00,2025-01-11 08:00:56+00
+731,311,delivery,"Bodija, Airport Road",Abuja,Oyo,241678,2026-04-26 09:39:50+00,2026-04-26 09:39:50+00
+732,15,delivery,"Ikeja, Ahmadu Bello Way",Lagos,Rivers,604488,2025-05-29 04:48:31+00,2025-05-29 04:48:31+00
+733,149,billing,"Bodija, Ahmadu Bello Way",Abuja,Enugu,907112,2026-05-20 16:01:41+00,2026-05-20 16:01:41+00
+734,475,billing,"Bodija, Adeola Odeku Street",Abuja,Oyo,259827,2025-04-26 02:00:28+00,2025-04-26 02:00:28+00
+735,456,billing,"Ikeja, Marina Road",Port Harcourt,Rivers,,2026-01-12 17:55:42+00,2026-01-12 17:55:42+00
+736,302,billing,"Ikeja, Independence Layout",Lagos,FCT,761033,2026-03-19 06:57:11+00,2026-03-19 06:57:11+00
+737,443,billing,"New Haven, Airport Road",Lagos,Kwara,519096,2025-11-19 20:56:48+00,2025-11-19 20:56:48+00
+738,498,billing,"Surulere, Adeola Odeku Street",Lagos,Kano,704403,2026-02-03 17:38:39+00,2026-02-03 17:38:39+00
+739,324,delivery,"Gwarinpa, Awolowo Road",Ilorin,FCT,618824,2026-03-06 17:26:00+00,2026-03-06 17:26:00+00
+740,356,billing,"Ikeja, Herbert Macaulay Way",Enugu,Rivers,,2025-12-15 05:23:27+00,2025-12-15 05:23:27+00
+741,481,billing,"Surulere, Ahmadu Bello Way",Benin City,Kwara,237530,2025-09-25 01:46:47+00,2025-09-25 01:46:47+00
+742,301,billing,"Bodija, Independence Layout",Ilorin,Oyo,752049,2026-07-16 13:36:13+00,2026-07-16 13:36:13+00
+743,213,delivery,"GRA, Herbert Macaulay Way",Ibadan,Rivers,263908,2025-08-08 09:23:02+00,2025-08-08 09:23:02+00
+744,504,billing,"GRA, Airport Road",Port Harcourt,Rivers,683880,2025-03-20 08:58:54+00,2025-03-20 08:58:54+00
+745,49,delivery,"Gwarinpa, Independence Layout",Ibadan,Oyo,,2025-01-15 01:58:43+00,2025-01-15 01:58:43+00
+746,516,delivery,"Wuse, Awolowo Road",Abuja,Rivers,226551,2025-01-25 19:57:50+00,2025-01-25 19:57:50+00
+747,576,billing,"Gwarinpa, Independence Layout",Benin City,Lagos,907504,2025-06-24 01:26:43+00,2025-06-24 01:26:43+00
+748,571,billing,"Rumuola, Allen Avenue",Lagos,Kwara,937799,2025-07-27 18:23:52+00,2025-07-27 18:23:52+00
+749,469,delivery,"Lekki, Allen Avenue",Lagos,FCT,275161,2026-10-16 16:30:16+00,2026-10-16 16:30:16+00
+750,121,billing,"Wuse, Herbert Macaulay Way",Enugu,Kwara,,2026-11-08 10:11:01+00,2026-11-08 10:11:01+00
+751,519,delivery,"Yaba, Independence Layout",Benin City,Oyo,228958,2026-01-23 02:40:53+00,2026-01-23 02:40:53+00
+752,207,billing,"Ikeja, Ahmadu Bello Way",Ilorin,Edo,400688,2025-12-08 01:34:29+00,2025-12-08 01:34:29+00
+753,518,delivery,"Gwarinpa, Independence Layout",Kano,Edo,760017,2025-05-14 00:33:04+00,2025-05-14 00:33:04+00
+754,252,billing,"Surulere, Herbert Macaulay Way",Kano,Kano,529192,2025-04-28 18:14:16+00,2025-04-28 18:14:16+00
+755,470,delivery,"Ikeja, Marina Road",Ibadan,Lagos,,2026-10-25 01:42:36+00,2026-10-25 01:42:36+00
+756,530,delivery,"Wuse, Independence Layout",Kano,Oyo,555158,2025-02-24 01:05:14+00,2025-02-24 01:05:14+00
+757,63,delivery,"Yaba, Adeola Odeku Street",Enugu,Kano,521531,2025-11-02 11:00:52+00,2025-11-02 11:00:52+00
+758,567,delivery,"Wuse, Independence Layout",Lagos,Enugu,653430,2026-11-10 12:05:04+00,2026-11-10 12:05:04+00
+759,151,billing,"GRA, Ahmadu Bello Way",Ilorin,Edo,951267,2026-06-28 22:26:46+00,2026-06-28 22:26:46+00
+760,415,billing,"Gwarinpa, Allen Avenue",Lagos,Edo,,2026-08-26 06:30:35+00,2026-08-26 06:30:35+00
+761,400,billing,"Rumuola, Airport Road",Port Harcourt,FCT,636527,2026-07-18 04:49:08+00,2026-07-18 04:49:08+00
+762,566,delivery,"Yaba, Adeola Odeku Street",Lagos,Enugu,353064,2025-08-31 12:48:24+00,2025-08-31 12:48:24+00
+763,312,billing,"Rumuola, Allen Avenue",Lagos,Edo,372375,2026-07-19 07:06:50+00,2026-07-19 07:06:50+00
+764,520,delivery,"Ikeja, Allen Avenue",Ilorin,Enugu,700242,2025-10-03 07:51:43+00,2025-10-03 07:51:43+00
+765,6,delivery,"Surulere, Ahmadu Bello Way",Benin City,Enugu,,2025-12-18 23:16:31+00,2025-12-18 23:16:31+00
+766,292,billing,"Bodija, Ahmadu Bello Way",Abuja,Edo,641539,2026-06-03 00:20:02+00,2026-06-03 00:20:02+00
+767,597,delivery,"GRA, Allen Avenue",Ibadan,Kano,968680,2025-05-30 13:29:24+00,2025-05-30 13:29:24+00
+768,422,delivery,"Ikeja, Awolowo Road",Ibadan,Kwara,325218,2025-03-05 15:36:21+00,2025-03-05 15:36:21+00
+769,457,delivery,"Rumuola, Awolowo Road",Kano,Enugu,712687,2025-03-02 15:22:49+00,2025-03-02 15:22:49+00
+770,511,billing,"GRA, Marina Road",Kano,Oyo,,2026-05-10 08:29:44+00,2026-05-10 08:29:44+00
+771,148,billing,"GRA, Marina Road",Ibadan,FCT,828206,2026-01-28 20:31:56+00,2026-01-28 20:31:56+00
+772,218,billing,"Ikeja, Herbert Macaulay Way",Benin City,FCT,730824,2025-12-20 17:52:29+00,2025-12-20 17:52:29+00
+773,419,delivery,"Wuse, Airport Road",Lagos,Oyo,223462,2025-03-27 16:48:54+00,2025-03-27 16:48:54+00
+774,381,delivery,"Gwarinpa, Airport Road",Ilorin,Lagos,929638,2025-08-25 20:12:22+00,2025-08-25 20:12:22+00
+775,147,billing,"Ikeja, Airport Road",Enugu,Rivers,,2025-04-21 09:40:40+00,2025-04-21 09:40:40+00
+776,188,billing,"Ikeja, Allen Avenue",Benin City,FCT,146853,2026-09-29 05:35:52+00,2026-09-29 05:35:52+00
+777,428,delivery,"New Haven, Marina Road",Benin City,Kano,598313,2026-01-09 17:46:43+00,2026-01-09 17:46:43+00
+778,136,billing,"Rumuola, Marina Road",Ilorin,Kwara,256220,2026-08-15 19:48:01+00,2026-08-15 19:48:01+00
+779,334,billing,"Bodija, Ahmadu Bello Way",Kano,Edo,667274,2025-03-11 08:57:06+00,2025-03-11 08:57:06+00
+780,47,billing,"Gwarinpa, Allen Avenue",Ibadan,Lagos,,2026-06-05 17:58:44+00,2026-06-05 17:58:44+00
+781,586,delivery,"Rumuola, Allen Avenue",Abuja,Rivers,748759,2026-05-05 10:05:13+00,2026-05-05 10:05:13+00
+782,555,delivery,"New Haven, Ahmadu Bello Way",Ilorin,Lagos,226127,2026-03-25 01:22:02+00,2026-03-25 01:22:02+00
+783,545,delivery,"Gwarinpa, Ahmadu Bello Way",Port Harcourt,Kwara,188760,2025-05-20 14:39:35+00,2025-05-20 14:39:35+00
+784,547,delivery,"Bodija, Adeola Odeku Street",Ilorin,Lagos,456471,2026-04-17 08:35:37+00,2026-04-17 08:35:37+00
+785,448,billing,"Ikeja, Independence Layout",Kano,Enugu,,2025-05-21 04:54:47+00,2025-05-21 04:54:47+00
+786,94,delivery,"Rumuola, Herbert Macaulay Way",Enugu,Oyo,291543,2025-03-31 01:07:50+00,2025-03-31 01:07:50+00
+787,262,delivery,"Yaba, Airport Road",Kano,Oyo,161776,2026-08-20 18:14:15+00,2026-08-20 18:14:15+00
+788,334,delivery,"Ikeja, Airport Road",Kano,FCT,435588,2025-05-21 22:37:09+00,2025-05-21 22:37:09+00
+789,146,delivery,"Gwarinpa, Awolowo Road",Abuja,Lagos,312399,2025-11-17 15:34:29+00,2025-11-17 15:34:29+00
+790,246,billing,"GRA, Awolowo Road",Abuja,Enugu,,2026-08-08 04:47:20+00,2026-08-08 04:47:20+00
+791,63,billing,"Rumuola, Awolowo Road",Abuja,Kwara,130311,2025-09-05 06:13:17+00,2025-09-05 06:13:17+00
+792,418,billing,"Ikeja, Airport Road",Abuja,Rivers,900041,2026-05-08 02:03:56+00,2026-05-08 02:03:56+00
+793,569,billing,"Gwarinpa, Awolowo Road",Ilorin,FCT,766684,2026-05-22 01:47:21+00,2026-05-22 01:47:21+00
+794,513,billing,"Wuse, Herbert Macaulay Way",Port Harcourt,Kano,682120,2025-06-08 00:42:41+00,2025-06-08 00:42:41+00
+795,463,delivery,"GRA, Airport Road",Ibadan,Lagos,,2025-02-02 11:03:39+00,2025-02-02 11:03:39+00
+796,62,delivery,"New Haven, Airport Road",Kano,Edo,762918,2026-01-10 12:36:12+00,2026-01-10 12:36:12+00
+797,218,delivery,"Ikeja, Herbert Macaulay Way",Abuja,Enugu,194074,2026-03-31 12:09:26+00,2026-03-31 12:09:26+00
+798,405,delivery,"Yaba, Airport Road",Kano,Rivers,740099,2026-06-27 11:39:57+00,2026-06-27 11:39:57+00
+799,517,delivery,"Wuse, Airport Road",Ilorin,Enugu,357875,2026-09-15 23:25:04+00,2026-09-15 23:25:04+00
+800,330,billing,"GRA, Independence Layout",Lagos,Oyo,,2025-09-23 08:26:28+00,2025-09-23 08:26:28+00
+801,3,billing,"Ikeja, Adeola Odeku Street",Ibadan,Kano,682789,2026-04-18 20:36:27+00,2026-04-18 20:36:27+00
+802,501,billing,"Rumuola, Allen Avenue",Abuja,Lagos,972504,2026-08-16 05:22:56+00,2026-08-16 05:22:56+00
+803,456,delivery,"Wuse, Awolowo Road",Benin City,Kano,285794,2026-06-07 03:34:19+00,2026-06-07 03:34:19+00
+804,9,billing,"Wuse, Ahmadu Bello Way",Ilorin,Lagos,332282,2025-04-07 21:46:01+00,2025-04-07 21:46:01+00
+805,21,delivery,"Wuse, Ahmadu Bello Way",Abuja,Enugu,,2026-08-13 01:59:31+00,2026-08-13 01:59:31+00
+806,227,billing,"Wuse, Adeola Odeku Street",Enugu,Kwara,838248,2025-07-01 22:53:04+00,2025-07-01 22:53:04+00
+807,215,billing,"Bodija, Allen Avenue",Enugu,Kwara,278759,2025-01-06 13:00:48+00,2025-01-06 13:00:48+00
+808,566,billing,"Lekki, Herbert Macaulay Way",Abuja,Oyo,372236,2025-05-31 12:08:21+00,2025-05-31 12:08:21+00
+809,584,billing,"Rumuola, Airport Road",Port Harcourt,Lagos,826649,2026-10-27 11:17:01+00,2026-10-27 11:17:01+00
+810,546,delivery,"Rumuola, Marina Road",Lagos,Kano,,2026-04-23 06:18:01+00,2026-04-23 06:18:01+00
+811,54,delivery,"Bodija, Awolowo Road",Enugu,FCT,813214,2026-10-26 05:06:01+00,2026-10-26 05:06:01+00
+812,531,billing,"Wuse, Adeola Odeku Street",Port Harcourt,Lagos,391434,2025-12-29 09:48:25+00,2025-12-29 09:48:25+00
+813,431,billing,"Wuse, Adeola Odeku Street",Kano,Rivers,450965,2026-02-18 12:50:49+00,2026-02-18 12:50:49+00
+814,84,delivery,"Surulere, Awolowo Road",Abuja,Rivers,306441,2026-11-15 14:13:27+00,2026-11-15 14:13:27+00
+815,169,delivery,"Lekki, Allen Avenue",Lagos,Kwara,,2025-09-13 17:11:31+00,2025-09-13 17:11:31+00
+816,443,delivery,"New Haven, Independence Layout",Enugu,Rivers,213080,2026-09-20 15:18:46+00,2026-09-20 15:18:46+00
+817,485,delivery,"Ikeja, Independence Layout",Port Harcourt,FCT,913433,2025-07-05 03:20:15+00,2025-07-05 03:20:15+00
+818,450,delivery,"GRA, Allen Avenue",Abuja,Lagos,134964,2026-08-17 11:49:47+00,2026-08-17 11:49:47+00
+819,387,delivery,"Yaba, Adeola Odeku Street",Ilorin,Lagos,416116,2025-09-01 07:57:06+00,2025-09-01 07:57:06+00
+820,443,delivery,"Ikeja, Adeola Odeku Street",Enugu,Kano,,2025-02-21 02:25:09+00,2025-02-21 02:25:09+00
+821,412,billing,"Surulere, Adeola Odeku Street",Ilorin,Kano,586759,2025-03-16 10:24:19+00,2025-03-16 10:24:19+00
+822,439,delivery,"Wuse, Adeola Odeku Street",Ilorin,Edo,716367,2026-11-15 11:14:10+00,2026-11-15 11:14:10+00
+823,198,delivery,"Ikeja, Allen Avenue",Port Harcourt,Oyo,768325,2025-03-25 21:23:19+00,2025-03-25 21:23:19+00
+824,522,delivery,"Bodija, Marina Road",Ilorin,Oyo,354964,2025-07-19 01:31:09+00,2025-07-19 01:31:09+00
+825,141,delivery,"Ikeja, Herbert Macaulay Way",Enugu,Kano,,2026-09-12 01:38:01+00,2026-09-12 01:38:01+00
+826,526,delivery,"Gwarinpa, Herbert Macaulay Way",Ibadan,Kwara,423669,2026-05-22 04:39:40+00,2026-05-22 04:39:40+00
+827,352,delivery,"Ikeja, Herbert Macaulay Way",Lagos,Rivers,631742,2025-08-15 01:49:30+00,2025-08-15 01:49:30+00
+828,573,delivery,"Bodija, Independence Layout",Port Harcourt,Rivers,771671,2026-10-29 23:22:09+00,2026-10-29 23:22:09+00
+829,207,delivery,"Wuse, Ahmadu Bello Way",Ilorin,Kwara,728897,2026-09-02 22:22:42+00,2026-09-02 22:22:42+00
+830,340,delivery,"New Haven, Airport Road",Kano,Edo,,2026-10-24 18:35:34+00,2026-10-24 18:35:34+00
+831,167,billing,"Ikeja, Marina Road",Port Harcourt,Lagos,769796,2025-03-23 10:30:23+00,2025-03-23 10:30:23+00
+832,229,billing,"GRA, Ahmadu Bello Way",Port Harcourt,Kwara,870270,2026-06-23 10:34:04+00,2026-06-23 10:34:04+00
+833,340,billing,"Surulere, Awolowo Road",Ibadan,Lagos,480442,2026-09-20 00:37:40+00,2026-09-20 00:37:40+00
+834,11,delivery,"Ikeja, Allen Avenue",Ibadan,Enugu,561802,2025-02-27 06:26:54+00,2025-02-27 06:26:54+00
+835,200,delivery,"Ikeja, Adeola Odeku Street",Port Harcourt,Rivers,,2026-05-06 08:55:46+00,2026-05-06 08:55:46+00
+836,291,billing,"Gwarinpa, Herbert Macaulay Way",Benin City,Rivers,287215,2025-05-16 06:19:41+00,2025-05-16 06:19:41+00
+837,201,billing,"Gwarinpa, Allen Avenue",Lagos,Oyo,497330,2025-01-17 16:38:25+00,2025-01-17 16:38:25+00
+838,114,billing,"Gwarinpa, Marina Road",Port Harcourt,Edo,948810,2025-09-20 19:55:17+00,2025-09-20 19:55:17+00
+839,382,billing,"Rumuola, Awolowo Road",Abuja,FCT,251449,2026-05-29 08:13:53+00,2026-05-29 08:13:53+00
+840,134,billing,"Surulere, Awolowo Road",Benin City,Edo,,2026-09-10 09:58:29+00,2026-09-10 09:58:29+00
+841,440,billing,"Ikeja, Ahmadu Bello Way",Enugu,Oyo,443599,2026-05-10 02:33:50+00,2026-05-10 02:33:50+00
+842,254,delivery,"Yaba, Marina Road",Port Harcourt,FCT,922782,2025-02-11 08:49:09+00,2025-02-11 08:49:09+00
+843,482,delivery,"Yaba, Awolowo Road",Benin City,Kwara,644099,2026-09-07 09:15:24+00,2026-09-07 09:15:24+00
+844,476,delivery,"Wuse, Marina Road",Ilorin,Kwara,381371,2025-05-20 00:46:27+00,2025-05-20 00:46:27+00
+845,596,delivery,"Surulere, Ahmadu Bello Way",Port Harcourt,Kwara,,2025-11-08 10:10:35+00,2025-11-08 10:10:35+00
+846,241,billing,"Gwarinpa, Awolowo Road",Kano,Oyo,492280,2025-11-04 12:06:37+00,2025-11-04 12:06:37+00
+847,261,delivery,"Yaba, Allen Avenue",Enugu,Kwara,644023,2026-03-04 15:01:57+00,2026-03-04 15:01:57+00
+848,361,delivery,"GRA, Independence Layout",Kano,Kwara,590263,2025-06-28 18:49:15+00,2025-06-28 18:49:15+00
+849,443,delivery,"GRA, Independence Layout",Enugu,Kano,125919,2025-11-14 15:25:56+00,2025-11-14 15:25:56+00
+850,184,billing,"Gwarinpa, Allen Avenue",Benin City,FCT,,2025-12-10 01:40:13+00,2025-12-10 01:40:13+00
