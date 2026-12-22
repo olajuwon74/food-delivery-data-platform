@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: food_delivery
+    description: "Raw food delivery data loaded into the warehouse by the Python ingestion pipeline."
+    database: food_delivery_dw
+    schema: staging
+    tables:
+      - name: customers
+      - name: addresses
+      - name: cuisines
+      - name: restaurants
+      - name: menu_items
+      - name: orders
+      - name: order_items
+      - name: payments
