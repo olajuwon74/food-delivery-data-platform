@@ -105,3 +105,35 @@ order by success_rate desc;
 
 -- 5. How many customers are new versus returning each month?
 
+with first_customer_order as (
+    select 
+        foi.customer_key,
+        foi.order_id,
+        dd.full_date as order_date,
+        date_trunc('month', dd.full_date) as order_month,
+        min(dd.full_date) over (partition by foi.customer_key) as first_order_date
+    from analytics.fact_order_items foi
+    join analytics.dim_date dd
+    on foi.order_date_key = dd.date_key
+),
+
+monthly_customer_order as (
+    select distinct
+        customer_key,
+        order_month,
+        date_trunc('month', first_order_date) as first_order_month
+    from first_customer_order
+)
+
+select 
+    order_month,
+    count(distinct customer_key) as total_customers,
+    count(distinct customer_key) filter (
+        where order_month = first_order_month
+    ) as new_customer,
+    count(distinct customer_key) filter(
+        where order_month > first_order_month
+    ) as returning_customer
+from monthly_customer_order
+group by order_month
+order by order_month;
